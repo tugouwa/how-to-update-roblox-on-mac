@@ -16,7 +16,7 @@
       "title": "Current Mac build",
       "body": "This is the build Roblox's own version service reports for the Mac client, read directly and dated. If your app is newer than this, you launched a game after we checked and Roblox already moved you up.",
       "table": {
-        "caption": "Mac client build served by Roblox, checked 2026-12-21",
+        "caption": "Mac client build served by Roblox",
         "columns": [
           "Version",
           "Build upload",

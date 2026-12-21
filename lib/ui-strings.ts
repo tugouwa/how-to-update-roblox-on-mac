@@ -11,7 +11,7 @@ const en: UiStrings = {
 
   // Build board (the home tool)
   boardLabel: "Mac client build status board",
-  boardHint: "Pick the symptom you see on your Mac — the matching fix appears under the table.",
+  boardHint: "Pick what your Mac shows — the matched fix appears below.",
   symptomLabel: "What is happening?",
   symptomLoop: "The update screen loops",
   symptomNoOpen: "The app won't open at all",

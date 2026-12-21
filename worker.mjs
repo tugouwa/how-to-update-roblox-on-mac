@@ -244,9 +244,13 @@ export async function handleContact(request, env, url) {
     return jsonResponse(400, { error: "invalid_input", detail: failed, message: failed === "email" ? "An email address is needed so a reply can reach you." : "The message itself is missing." });
   }
   contactHits.set(ip, [...recent, now]);
+  const id = "msg_" + [...crypto.getRandomValues(new Uint8Array(8))]
+    .map((byte) => byte.toString(16).padStart(2, "0"))
+    .join("");
+  const path = typeof body?.path === "string" && body.path.startsWith("/") ? body.path.slice(0, 200) : "/contact/";
   try {
-    await env.DB.prepare("INSERT INTO shipsite_contact_messages (name, email, message) VALUES (?1, ?2, ?3)")
-      .bind(name, email, message)
+    await env.DB.prepare("INSERT INTO shipsite_contact_messages (id, path, payload) VALUES (?1, ?2, ?3)")
+      .bind(id, path, JSON.stringify({ name, email, message }))
       .run();
   } catch (error) {
     console.warn(`contact-write-failed: ${error?.message ?? error}`);

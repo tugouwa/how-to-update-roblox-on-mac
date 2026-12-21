@@ -257,8 +257,9 @@ a:hover { text-decoration-thickness: 2px; }
 
 .ss-tool {
   background: var(--surface);
-  border: 0;
+  border: 1px solid var(--line-strong);
   border-radius: var(--radius);
+  box-shadow: 0 18px 44px rgba(7, 9, 14, 0.45);
 }
 .board-controls { display: flex; flex-direction: column; gap: 12px; }
 .board-label { font-weight: 600; font-size: 0.9rem; color: var(--text-muted); }
@@ -433,6 +434,9 @@ ol.ss-points > li::before { color: var(--text-muted); background: var(--surface-
 }
 
 .ss-closing-actions { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; align-items: center; }
+/* One group, one height: the band's primary and secondary buttons share the
+   primary's frame (12px block padding, 2px border) so they measure the same. */
+.ss-closing-actions .ss-primary, .ss-closing-actions .ss-secondary { min-block-size: 58px; padding-block: 12px; border-width: 2px; }
 
 /* ---- Motion safety ---------------------------------------------------------------------------- */
 
