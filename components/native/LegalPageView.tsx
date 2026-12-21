@@ -15,7 +15,7 @@ export function LegalPageView({ route, content, config }: NativeRouteProps) {
   const sections = content.sections ?? [];
   return (
     <>
-      <SiteHeader config={config} path={route.path} />
+      <SiteHeader config={config} currentPath={route.path} />
       <main id="main" className="ss-legal">
         <header className="ss-hero ss-lines">
           <div className="ss-container">

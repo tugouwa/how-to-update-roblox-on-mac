@@ -26,7 +26,7 @@ export default function HomePage({ route, content, config }: NativeRouteProps) {
 
   return (
     <>
-      <SiteHeader config={config} path={route.path} />
+      <SiteHeader config={config} currentPath={route.path} />
       <main id="main">
         <HeroTool title={content.h1} intro={paragraph(content.heroText)}>
           {status?.table ? (
