@@ -30,7 +30,14 @@ export default function UpdatesPage({ route, content, config }: NativeRouteProps
                 <StatusTable caption={table.caption} dataset={{ columns: table.columns, rows: table.rows, lastCheckedAt: table.lastCheckedAt }} />
                 {date && !(table.caption ?? "").includes(date) ? (
                   <p className="ss-table-note">
-                    {t.tableLastChecked} <time dateTime={date}>{date}</time>
+                    {t.tableLastChecked}{" "}
+                    {table?.rows?.[0]?.sourceUrl ? (
+                      <a href={table.rows[0].sourceUrl} rel="noopener noreferrer">
+                        <time dateTime={date}>{date}</time>
+                      </a>
+                    ) : (
+                      <time dateTime={date}>{date}</time>
+                    )}
                   </p>
                 ) : null}
               </div>

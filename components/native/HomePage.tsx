@@ -49,7 +49,13 @@ export default function HomePage({ route, content, config }: NativeRouteProps) {
             lead={steps.body}
             aside={
               <div className="ss-strip" role="region" aria-label={t.statusStripLabel}>
-                <span className="ss-stamp" data-status="working">{stamp}</span>
+                {status?.table?.rows?.[0]?.sourceUrl ? (
+                  <a href={status.table.rows[0].sourceUrl} rel="noopener noreferrer">
+                    <span className="ss-stamp" data-status="working">{stamp}</span>
+                  </a>
+                ) : (
+                  <span className="ss-stamp" data-status="working">{stamp}</span>
+                )}
                 <p>{status?.body ? inline(status.body) : null}</p>
                 <a href="/updates/">{t.asideLink}</a>
               </div>

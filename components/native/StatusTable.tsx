@@ -28,10 +28,13 @@ export function StatusTable({ caption, dataset }: { caption?: string; dataset: D
                 {row.cells.map((cell, cellIndex) => {
                   const column = dataset.columns[cellIndex] ?? "";
                   const isStatus = column.toLowerCase() === "status";
+                  const isChecked = column.toLowerCase() === "checked";
                   return (
                     <td key={cellIndex} data-label={column} className={`ss-col-${columnSlug(column)}`}>
                       {isStatus ? (
                         <span className="ss-stamp" data-status={row.status ?? "working"}>{cell}</span>
+                      ) : isChecked && row.sourceUrl ? (
+                        <a href={row.sourceUrl} rel="noopener noreferrer">{cell}</a>
                       ) : (
                         cell
                       )}
