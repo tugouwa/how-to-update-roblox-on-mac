@@ -96,7 +96,7 @@ export function SymptomFinder({
         <div className="ss-tool-part board-answer">
           <StatusTable caption={caption} dataset={dataset} />
           {fix ? (
-            <div className="ss-fix" role="status" aria-live="polite" data-tool-output="">
+            <div className="ss-fix" role="status" aria-live="polite" data-tool-output="" data-state="success">
               <h3>{fix.title}</h3>
               <p>{fix.body}</p>
               {note ? <p className="ss-fix-note">{note}</p> : null}
@@ -123,7 +123,7 @@ export function SymptomFinder({
             ))}
           </select>
           <p className="ss-hint">{t.boardHint}</p>
-          <button type="button" className="ss-primary board-run" onClick={run}>
+          <button type="button" className="ss-primary board-run" data-jtbd-action="run" onClick={run}>
             {t.findFix}
           </button>
         </div>

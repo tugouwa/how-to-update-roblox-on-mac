@@ -6,564 +6,282 @@
   "language": "en",
   "locales": [],
   "routes": [
-  {
-    "path": "/",
-    "contentKey": "home",
-    "title": "How to Update Roblox on Mac — Current Version & Quick Fix",
-    "description": "Roblox on Mac updates itself when you launch a game. See today's Mac client build, the quick fix when the update fails, and when it was last checked.",
-    "index": true,
-    "canonical": "/",
-    "navLabel": "Home",
-    "role": "home",
-    "routeArchetype": "home_tool",
-    "indexPolicy": "index",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/",
-    "coverageMode": "direct_screen",
-    "representativeScreenId": null,
-    "designIrHash": "7b49155b3739cba49b0824c7d5b8790aec0ec663cfd3b56258f174f652664a5c",
-    "requiredStates": [
-      "empty",
-      "selected_or_uploaded",
-      "processing",
-      "success",
-      "validation_error",
-      "runtime_error",
-      "reset"
-    ],
-    "requiredActions": [
-      "select_or_upload",
-      "preview_source",
-      "start_or_confirm_processing",
-      "preview_result",
-      "download",
-      "replace_or_reset"
-    ],
-    "copyContractRef": "copy:a597e27f6c65be3be1bf9ca4af922221e61af28f9834d3a81d09152127e09035",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-21"
-  },
-  {
-    "path": "/updates/",
-    "contentKey": "updates",
-    "title": "Roblox Mac Version History — Builds Checked & Dated",
-    "description": "The Mac client build Roblox is serving right now, read from its own version service and dated. Check here before you troubleshoot an update that looks wrong.",
-    "index": true,
-    "canonical": "/updates/",
-    "navLabel": "Version History",
-    "role": "directory",
-    "routeArchetype": "article_guide",
-    "indexPolicy": "index",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/updates/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "a6383e31932b7ce0a5ca6dd6bdfeba070909c54cbbf16117fda1c6e05d21c193",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_context",
-      "follow_contextual_cta"
-    ],
-    "copyContractRef": "copy:e31aadfc416804f4ae8cc7512fa5c5b2be319d2a918bb6f742095cc6e1d6b656",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-21"
-  },
-  {
-    "path": "/contact/",
-    "contentKey": "contact",
-    "title": "Contact How to Update Roblox on Mac",
-    "description": "Report an outdated step, a wrong date in the version history, or a privacy question. Tell us what stopped working and we check it.",
-    "index": true,
-    "canonical": "/contact/",
-    "navLabel": "Contact",
-    "role": "contact",
-    "routeArchetype": "article_guide",
-    "indexPolicy": "index",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/contact/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "aac141862bf1bec90a6d86a3b254df07a171a10e8af420bf46b2b7653ef1587a",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_context",
-      "follow_contextual_cta"
-    ],
-    "copyContractRef": "copy:40a100a105a960ddd1332f65a5e124d651bab00791bf5afdfd0cbd4eaf03a8b5",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-21"
-  },
-  {
-    "path": "/privacy/",
-    "contentKey": "privacy",
-    "title": "Privacy Policy — How to Update Roblox on Mac",
-    "description": "What this site collects, what it never asks for, and how to have a message you sent removed. Short and in plain language.",
-    "index": true,
-    "canonical": "/privacy/",
-    "navLabel": "Privacy",
-    "role": "legal",
-    "routeArchetype": "legal",
-    "indexPolicy": "index",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/privacy/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "9f1d1b4ad3101e68a5d5bb7f9c3d27b51c24677a3ffb3727a302822f6d6525f8",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:738b812aebfd783a39f51129be1f92b4f80998ac2ee3959101b05c1e42911dba",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-21"
-  },
-  {
-    "path": "/terms/",
-    "contentKey": "terms",
-    "title": "Terms of Use — How to Update Roblox on Mac",
-    "description": "An unofficial fan reference to updating the Roblox client on macOS. Not affiliated with Roblox Corporation. Read the terms before relying on the guide.",
-    "index": true,
-    "canonical": "/terms/",
-    "navLabel": "Terms",
-    "role": "legal",
-    "routeArchetype": "legal",
-    "indexPolicy": "index",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/terms/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "2643c9e53d1b6cfa321cda9858344aa10f5aca80421e4d571fcd5d4b3854280a",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:1bd17e96f88467694ba69b72a6c6151282d3f4bbde9f37495602c2742d143f2d",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-21"
-  },
-  {
-    "path": "/cookies/",
-    "contentKey": "cookies",
-    "title": "Cookie Policy — How to Update Roblox on Mac",
-    "description": "This site uses no advertising or tracking cookies. What may be set, why, and how to clear cookies in your browser.",
-    "index": true,
-    "canonical": "/cookies/",
-    "navLabel": "Cookie Policy — How to Update Roblox on Mac",
-    "routeArchetype": "legal",
-    "indexPolicy": "index",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/cookies/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "7278c3d90d97d0f85360968debb409ca55c4d75d730072a17ea072e4995998bf",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:eaa09c31253b969a8f13162f188c4ee7b43475578e874b556b2a4e3264071cc1",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-21"
-  }
-],
+    {
+      "path": "/",
+      "contentKey": "home",
+      "title": "How to Update Roblox on Mac — Current Version & Quick Fix",
+      "description": "Roblox on Mac updates itself when you launch a game. See today's Mac client build, the quick fix when the update fails, and when it was last checked.",
+      "index": true,
+      "canonical": "/",
+      "navLabel": "Home",
+      "role": "home",
+      "routeArchetype": "home_tool",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/",
+      "coverageMode": "direct_screen",
+      "representativeScreenId": null,
+      "designIrHash": "7b49155b3739cba49b0824c7d5b8790aec0ec663cfd3b56258f174f652664a5c",
+      "requiredStates": [
+        "empty",
+        "selected_or_uploaded",
+        "processing",
+        "success",
+        "validation_error",
+        "runtime_error",
+        "reset"
+      ],
+      "requiredActions": [
+        "select_or_upload",
+        "preview_source",
+        "start_or_confirm_processing",
+        "preview_result",
+        "download",
+        "replace_or_reset"
+      ],
+      "copyContractRef": "copy:a597e27f6c65be3be1bf9ca4af922221e61af28f9834d3a81d09152127e09035",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-21"
+    },
+    {
+      "path": "/updates/",
+      "contentKey": "updates",
+      "title": "Roblox Mac Version History — Builds Checked & Dated",
+      "description": "The Mac client build Roblox is serving right now, read from its own version service and dated. Check here before you troubleshoot an update that looks wrong.",
+      "index": true,
+      "canonical": "/updates/",
+      "navLabel": "Version History",
+      "role": "directory",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/updates/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "a6383e31932b7ce0a5ca6dd6bdfeba070909c54cbbf16117fda1c6e05d21c193",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:e31aadfc416804f4ae8cc7512fa5c5b2be319d2a918bb6f742095cc6e1d6b656",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-21"
+    },
+    {
+      "path": "/contact/",
+      "contentKey": "contact",
+      "title": "Contact How to Update Roblox on Mac",
+      "description": "Report an outdated step, a wrong date in the version history, or a privacy question. Tell us what stopped working and we check it.",
+      "index": true,
+      "canonical": "/contact/",
+      "navLabel": "Contact",
+      "role": "contact",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/contact/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "aac141862bf1bec90a6d86a3b254df07a171a10e8af420bf46b2b7653ef1587a",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:40a100a105a960ddd1332f65a5e124d651bab00791bf5afdfd0cbd4eaf03a8b5",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-21"
+    },
+    {
+      "path": "/privacy/",
+      "contentKey": "privacy",
+      "title": "Privacy Policy — How to Update Roblox on Mac",
+      "description": "What this site collects, what it never asks for, and how to have a message you sent removed. Short and in plain language.",
+      "index": true,
+      "canonical": "/privacy/",
+      "navLabel": "Privacy",
+      "role": "legal",
+      "routeArchetype": "legal",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/privacy/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "9f1d1b4ad3101e68a5d5bb7f9c3d27b51c24677a3ffb3727a302822f6d6525f8",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:738b812aebfd783a39f51129be1f92b4f80998ac2ee3959101b05c1e42911dba",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-21"
+    },
+    {
+      "path": "/terms/",
+      "contentKey": "terms",
+      "title": "Terms of Use — How to Update Roblox on Mac",
+      "description": "An unofficial fan reference to updating the Roblox client on macOS. Not affiliated with Roblox Corporation. Read the terms before relying on the guide.",
+      "index": true,
+      "canonical": "/terms/",
+      "navLabel": "Terms",
+      "role": "legal",
+      "routeArchetype": "legal",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/terms/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "2643c9e53d1b6cfa321cda9858344aa10f5aca80421e4d571fcd5d4b3854280a",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:1bd17e96f88467694ba69b72a6c6151282d3f4bbde9f37495602c2742d143f2d",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-21"
+    },
+    {
+      "path": "/cookies/",
+      "contentKey": "cookies",
+      "title": "Cookie Policy — How to Update Roblox on Mac",
+      "description": "This site uses no advertising or tracking cookies. What may be set, why, and how to clear cookies in your browser.",
+      "index": true,
+      "canonical": "/cookies/",
+      "navLabel": "Cookie Policy — How to Update Roblox on Mac",
+      "routeArchetype": "legal",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/cookies/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "7278c3d90d97d0f85360968debb409ca55c4d75d730072a17ea072e4995998bf",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:eaa09c31253b969a8f13162f188c4ee7b43475578e874b556b2a4e3264071cc1",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-21"
+    }
+  ],
   "nav": [
-  {
-    "label": "Home",
-    "href": "/"
-  },
-  {
-    "label": "Version History",
-    "href": "/updates/"
-  }
-],
+    {
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "label": "Version History",
+      "href": "/updates/"
+    }
+  ],
   "navGroups": [],
   "navMore": [],
   "design": {
-  "background": "#14171f",
-  "surface": "#1e2230",
-  "text": "#eceef6",
-  "accent": "#ff5c46",
-  "font": "system-ui, sans-serif"
-},
-  "visual": {
-  "layoutArchetype": "A status board page: one dominant data panel near the top, r",
-  "navigationModel": "Header: brand left, Version History and Contact grouped besi",
-  "heroComposition": "One compact h1 line naming the tool, then the build status b",
-  "radiusFamily": "Two levels: 14px on the board and cards, 10px on controls an",
-  "buttonGeometry": "One flat signal-red fill #ff5c46, 10px radius, 48px minimum",
-  "surfaceTreatment": "Panels and cards are one tone step above the dark slate grou",
-  "backgroundTexture": "None on the ground; the stamped border treatment on status c",
-  "dataDisplay": "Tables with a status stamp per row and a checked date on eve",
-  "iconLanguage": "Thin inline SVG drawn in code, 2px even stroke, one motif: t",
-  "sectionSequence": [
-    "status-board-build-table-symptom-finder",
-    "how-updating-works-steps",
-    "when-the-update-fails-fix-cards-photo",
-    "faq",
-    "closing-band-back-to-the-board"
-  ],
-  "density": "comfortable",
-  "motion": "subtle",
-  "motionMotifs": [
-    "a matched fix slides in under the board, 200ms, opacity plus",
-    "status stamps settle with a one-time 150ms scale from 0.97 t",
-    "all motion shows final state instantly under prefers-reduced"
-  ],
-  "typeScale": 1.6,
-  "headingWeight": 700,
-  "headingCase": "none",
-  "contentMeasure": 72,
-  "maxWidth": 1160,
-  "colors": {
     "background": "#14171f",
     "surface": "#1e2230",
     "text": "#eceef6",
     "accent": "#ff5c46",
-    "secondary": "#3ecf9c",
-    "gradient": {
-      "angle": 195,
-      "from": "#301f24",
-      "to": "#5b2c2b"
+    "font": "system-ui, sans-serif"
+  },
+  "visual": {
+    "layoutArchetype": "A status board page: one dominant data panel near the top, r",
+    "navigationModel": "Header: brand left, Version History and Contact grouped besi",
+    "heroComposition": "One compact h1 line naming the tool, then the build status b",
+    "radiusFamily": "Two levels: 14px on the board and cards, 10px on controls an",
+    "buttonGeometry": "One flat signal-red fill #ff5c46, 10px radius, 48px minimum",
+    "surfaceTreatment": "Panels and cards are one tone step above the dark slate grou",
+    "backgroundTexture": "None on the ground; the stamped border treatment on status c",
+    "dataDisplay": "Tables with a status stamp per row and a checked date on eve",
+    "iconLanguage": "Thin inline SVG drawn in code, 2px even stroke, one motif: t",
+    "sectionSequence": [
+      "status-board-build-table-symptom-finder",
+      "how-updating-works-steps",
+      "when-the-update-fails-fix-cards-photo",
+      "faq",
+      "closing-band-back-to-the-board"
+    ],
+    "density": "comfortable",
+    "motion": "subtle",
+    "motionMotifs": [
+      "a matched fix slides in under the board, 200ms, opacity plus",
+      "status stamps settle with a one-time 150ms scale from 0.97 t",
+      "all motion shows final state instantly under prefers-reduced"
+    ],
+    "typeScale": 1.6,
+    "headingWeight": 700,
+    "headingCase": "none",
+    "contentMeasure": 72,
+    "maxWidth": 1160,
+    "colors": {
+      "background": "#14171f",
+      "surface": "#1e2230",
+      "text": "#eceef6",
+      "accent": "#ff5c46",
+      "secondary": "#3ecf9c",
+      "gradient": {
+        "angle": 195,
+        "from": "#301f24",
+        "to": "#5b2c2b"
+      },
+      "font": "'Instrument Sans', 'Segoe UI', sans-serif",
+      "headingFont": "'Gabarito', 'Instrument Sans', sans-serif"
     },
-    "font": "'Instrument Sans', 'Segoe UI', sans-serif",
-    "headingFont": "'Gabarito', 'Instrument Sans', sans-serif"
-  },
-  "variantDefaults": {
-    "hero": "one compact title line directly on the ground, no lede above",
-    "table": "status stamp and checked date are mandatory per row; tinted",
-    "tool": "one bounded board card: build table as its face, symptom sel",
-    "faq": "collapsed, first question open, answers never restate a fact"
-  },
-  "aestheticDirection": "dated build stamp",
-  "customDialect": {
-    "space": {
-      "related": 1,
-      "group": 1.1,
-      "section": 1.2
+    "variantDefaults": {
+      "hero": "one compact title line directly on the ground, no lede above",
+      "table": "status stamp and checked date are mandatory per row; tinted",
+      "tool": "one bounded board card: build table as its face, symptom sel",
+      "faq": "collapsed, first question open, answers never restate a fact"
     },
-    "headingTracking": "-0.01em",
-    "displayFloorBoost": 1,
-    "textureOpacity": 0,
-    "motion": {
-      "duration": 1,
-      "distance": 1,
-      "ease": "cubic-bezier(0.3,0,0.2,1)"
-    }
-  },
-  "firstScreenBrief": "",
-  "brandVoice": {
-    "headline": "Checked today, dated on the page",
-    "lede": "See the Mac build Roblox is serving right now, then fix the update that failed."
-  },
-  "signatureObject": "",
-  "subjectInventory": []
-},
-  "composition": {
-  "root": {
-    "type": "shell",
-    "children": [
-      {
-        "type": "nav"
+    "aestheticDirection": "dated build stamp",
+    "customDialect": {
+      "space": {
+        "related": 1,
+        "group": 1.1,
+        "section": 1.2
       },
-      {
-        "type": "hero",
-        "variant": "one compact h1 line, nothing above the board",
-        "label": "How to Update Roblox on Mac",
-        "emphasis": "lead"
-      },
-      {
-        "type": "row",
-        "collapse": "stack",
-        "children": [
-          {
-            "type": "group",
-            "span": 7,
-            "children": [
-              {
-                "type": "steps",
-                "variant": "three plainly numbered steps a beginner follows in order, ea",
-                "source": "update-steps"
-              }
-            ]
-          },
-          {
-            "type": "group",
-            "span": 5,
-            "sticky": true,
-            "children": [
-              {
-                "type": "statusStrip",
-                "variant": "one quiet last-checked line restating the stamp, plus the li",
-                "source": "current-version-status"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "type": "row",
-        "collapse": "stack",
-        "children": [
-          {
-            "type": "group",
-            "span": 8,
-            "children": [
-              {
-                "type": "cards",
-                "variant": "fix cards, one per cause, each carrying its one-line test, s",
-                "source": "when-update-fails"
-              }
-            ]
-          },
-          {
-            "type": "group",
-            "span": 4,
-            "children": [
-              {
-                "type": "media",
-                "variant": "the one photograph of a Mac that will not update, set to the",
-                "source": "when-update-fails"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "type": "faq",
-        "variant": "collapsed questions, first one open",
-        "source": "faq"
-      },
-      {
-        "type": "actions",
-        "variant": "closing band: one link whose words are the tool's own verb,"
-      },
-      {
-        "type": "tool",
-        "emphasis": "lead",
-        "capability": "reference-query"
-      },
-      {
-        "type": "footer"
+      "headingTracking": "-0.01em",
+      "displayFloorBoost": 1,
+      "textureOpacity": 0,
+      "motion": {
+        "duration": 1,
+        "distance": 1,
+        "ease": "cubic-bezier(0.3,0,0.2,1)"
       }
-    ]
-  }
-},
-  "routeCompositions": {
-  "/updates/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero",
-          "label": "Roblox Mac Version History",
-          "emphasis": "lead"
-        },
-        {
-          "type": "table",
-          "variant": "the build record table: stamp-styled status chips and a chec",
-          "source": "version-table",
-          "mobilePresentation": "cards"
-        },
-        {
-          "type": "group",
-          "children": [
-            {
-              "type": "steps",
-              "variant": "three plainly numbered checks",
-              "source": "how-this-page-is-checked"
-            }
-          ]
-        },
-        {
-          "type": "actions",
-          "variant": "closing band back to the home quick fix"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
+    },
+    "firstScreenBrief": "",
+    "brandVoice": {
+      "headline": "Checked today, dated on the page",
+      "lede": "See the Mac build Roblox is serving right now, then fix the update that failed."
+    },
+    "signatureObject": "",
+    "subjectInventory": []
   },
-  "/contact/": {
+  "composition": {
     "root": {
       "type": "shell",
       "children": [
         {
           "type": "nav"
-        },
-        {
-          "type": "hero",
-          "label": "Contact & Report an Outdated Step",
-          "emphasis": "lead"
-        },
-        {
-          "type": "row",
-          "collapse": "stack",
-          "children": [
-            {
-              "type": "group",
-              "span": 6,
-              "children": [
-                {
-                  "type": "cards",
-                  "variant": "what to write, as three short items",
-                  "source": "what-to-write-about"
-                }
-              ]
-            },
-            {
-              "type": "group",
-              "span": 6,
-              "children": [
-                {
-                  "type": "cards",
-                  "variant": "what to include, as three short items",
-                  "source": "what-to-include"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "prose",
-          "source": "what-this-site-cannot-help-with"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/privacy/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero",
-          "label": "Privacy Policy",
-          "emphasis": "lead"
-        },
-        {
-          "type": "prose",
-          "source": "what-we-collect"
-        },
-        {
-          "type": "prose",
-          "source": "what-we-never-collect"
-        },
-        {
-          "type": "prose",
-          "source": "third-party-links"
-        },
-        {
-          "type": "prose",
-          "source": "deletion-requests"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/terms/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero",
-          "label": "Terms of Use",
-          "emphasis": "lead"
-        },
-        {
-          "type": "prose",
-          "source": "what-this-site-is"
-        },
-        {
-          "type": "prose",
-          "source": "acceptable-use"
-        },
-        {
-          "type": "prose",
-          "source": "liability"
-        },
-        {
-          "type": "prose",
-          "source": "changes"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/cookies/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero",
-          "label": "Cookie Policy",
-          "emphasis": "lead"
-        },
-        {
-          "type": "prose",
-          "source": "cookies-this-site-uses"
-        },
-        {
-          "type": "prose",
-          "source": "no-tracking"
-        },
-        {
-          "type": "prose",
-          "source": "clearing-cookies"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "tool",
-          "emphasis": "lead",
-          "capability": "reference-query"
         },
         {
           "type": "hero",
@@ -638,191 +356,483 @@
           "variant": "closing band: one link whose words are the tool's own verb,"
         },
         {
+          "type": "tool",
+          "emphasis": "lead",
+          "capability": "reference-query"
+        },
+        {
           "type": "footer"
         }
       ]
     }
-  }
-},
+  },
+  "routeCompositions": {
+    "/updates/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "label": "Roblox Mac Version History",
+            "emphasis": "lead"
+          },
+          {
+            "type": "table",
+            "variant": "the build record table: stamp-styled status chips and a chec",
+            "source": "version-table",
+            "mobilePresentation": "cards"
+          },
+          {
+            "type": "group",
+            "children": [
+              {
+                "type": "steps",
+                "variant": "three plainly numbered checks",
+                "source": "how-this-page-is-checked"
+              }
+            ]
+          },
+          {
+            "type": "actions",
+            "variant": "closing band back to the home quick fix"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/contact/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "label": "Contact & Report an Outdated Step",
+            "emphasis": "lead"
+          },
+          {
+            "type": "row",
+            "collapse": "stack",
+            "children": [
+              {
+                "type": "group",
+                "span": 6,
+                "children": [
+                  {
+                    "type": "cards",
+                    "variant": "what to write, as three short items",
+                    "source": "what-to-write-about"
+                  }
+                ]
+              },
+              {
+                "type": "group",
+                "span": 6,
+                "children": [
+                  {
+                    "type": "cards",
+                    "variant": "what to include, as three short items",
+                    "source": "what-to-include"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "prose",
+            "source": "what-this-site-cannot-help-with"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/privacy/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "label": "Privacy Policy",
+            "emphasis": "lead"
+          },
+          {
+            "type": "prose",
+            "source": "what-we-collect"
+          },
+          {
+            "type": "prose",
+            "source": "what-we-never-collect"
+          },
+          {
+            "type": "prose",
+            "source": "third-party-links"
+          },
+          {
+            "type": "prose",
+            "source": "deletion-requests"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/terms/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "label": "Terms of Use",
+            "emphasis": "lead"
+          },
+          {
+            "type": "prose",
+            "source": "what-this-site-is"
+          },
+          {
+            "type": "prose",
+            "source": "acceptable-use"
+          },
+          {
+            "type": "prose",
+            "source": "liability"
+          },
+          {
+            "type": "prose",
+            "source": "changes"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/cookies/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "label": "Cookie Policy",
+            "emphasis": "lead"
+          },
+          {
+            "type": "prose",
+            "source": "cookies-this-site-uses"
+          },
+          {
+            "type": "prose",
+            "source": "no-tracking"
+          },
+          {
+            "type": "prose",
+            "source": "clearing-cookies"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "tool",
+            "emphasis": "lead",
+            "capability": "reference-query"
+          },
+          {
+            "type": "hero",
+            "variant": "one compact h1 line, nothing above the board",
+            "label": "How to Update Roblox on Mac",
+            "emphasis": "lead"
+          },
+          {
+            "type": "row",
+            "collapse": "stack",
+            "children": [
+              {
+                "type": "group",
+                "span": 7,
+                "children": [
+                  {
+                    "type": "steps",
+                    "variant": "three plainly numbered steps a beginner follows in order, ea",
+                    "source": "update-steps"
+                  }
+                ]
+              },
+              {
+                "type": "group",
+                "span": 5,
+                "sticky": true,
+                "children": [
+                  {
+                    "type": "statusStrip",
+                    "variant": "one quiet last-checked line restating the stamp, plus the li",
+                    "source": "current-version-status"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "row",
+            "collapse": "stack",
+            "children": [
+              {
+                "type": "group",
+                "span": 8,
+                "children": [
+                  {
+                    "type": "cards",
+                    "variant": "fix cards, one per cause, each carrying its one-line test, s",
+                    "source": "when-update-fails"
+                  }
+                ]
+              },
+              {
+                "type": "group",
+                "span": 4,
+                "children": [
+                  {
+                    "type": "media",
+                    "variant": "the one photograph of a Mac that will not update, set to the",
+                    "source": "when-update-fails"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "faq",
+            "variant": "collapsed questions, first one open",
+            "source": "faq"
+          },
+          {
+            "type": "actions",
+            "variant": "closing band: one link whose words are the tool's own verb,"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    }
+  },
   "capabilities": [
-  {
-    "id": "reference-query",
-    "title": "Search published rows",
-    "summary": "Search, filter and rank rows the site already publishes, without a network call.",
-    "operation": "dataset-query",
-    "params": {
-      "source": "version-table",
-      "pageSize": 25,
-      "searchColumns": [
-        "0",
-        "1"
+    {
+      "id": "reference-query",
+      "title": "Search published rows",
+      "summary": "Search, filter and rank rows the site already publishes, without a network call.",
+      "operation": "dataset-query",
+      "params": {
+        "source": "version-table",
+        "pageSize": 25,
+        "searchColumns": [
+          "0",
+          "1"
+        ],
+        "statusFilter": true
+      },
+      "execution": "client",
+      "privacy": "in-browser",
+      "privacyNote": "Runs entirely in this browser. Nothing is uploaded.",
+      "inputs": [
+        {
+          "id": "query",
+          "kind": "text",
+          "label": "Search"
+        }
       ],
-      "statusFilter": true
-    },
-    "execution": "client",
-    "privacy": "in-browser",
-    "privacyNote": "Runs entirely in this browser. Nothing is uploaded.",
-    "inputs": [
-      {
-        "id": "query",
-        "kind": "text",
-        "label": "Search"
-      }
-    ],
-    "outputs": [
-      {
-        "kind": "table",
-        "label": "Matching rows"
-      }
-    ],
-    "states": {
-      "idle": "Ready",
-      "working": "Searching",
-      "success": "Matches",
-      "error": "Search failed",
-      "empty": "No matches"
-    },
-    "validation": [],
-    "limits": {},
-    "telemetry": [
-      "reference-query-run"
-    ]
-  }
-],
+      "outputs": [
+        {
+          "kind": "table",
+          "label": "Matching rows"
+        }
+      ],
+      "states": {
+        "idle": "Ready",
+        "working": "Searching",
+        "success": "Matches",
+        "error": "Search failed",
+        "empty": "No matches"
+      },
+      "validation": [],
+      "limits": {},
+      "telemetry": [
+        "reference-query-run"
+      ]
+    }
+  ],
   "toolSpecs": [],
-  "runtimeRequirements": {"requiresCapability":false,"requiredCapabilityOperations":[],"requiresAuth":false,"requiresBilling":false},
+  "runtimeRequirements": {
+    "requiresCapability": false,
+    "requiredCapabilityOperations": [],
+    "requiresAuth": false,
+    "requiresBilling": false
+  },
   "publicSalesAllowed": false,
-  "freeFirstLaunch": null,
-  "runtimePrivacy": {"analytics":"aggregate","requiresConsent":false},
+  "runtimePrivacy": {
+    "analytics": "aggregate",
+    "requiresConsent": false
+  },
   "demandSelectionHash": "36a035a5bc082bfecfd078060f030eef90d90784fe6b5d9c751dca2c2a6b45d7",
   "assetPlan": [
-  {
-    "path": "/images/slots/failed-update.png",
-    "subject": "Abstract editorial drawing of a stalled update bar under a dated stamp, on a slate desk-panel",
-    "purpose": "",
-    "alt": "Abstract drawing of a stalled progress bar under a dated stamp",
-    "source": "https://images.pexels.com/photos/326513/pexels-photo-326513.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-    "sourcePage": "https://www.pexels.com/photo/turned-on-silver-imac-on-desk-326513/",
-    "license": "pexels-license",
-    "attribution": "Tranmautritam via Pexels",
-    "kind": "decorative",
-    "role": "section-media",
-    "route": "/",
-    "sectionId": "when-update-fails",
-    "recordKey": null,
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null,
-    "treatment": "Set to the side column's width beside the fix cards, drawn entirely in the site's slate palette so the red and green stamps stay the loudest colour on the page"
-  },
-  {
-    "path": "/images/site-atmosphere.png",
-    "subject": "atmospheric scene matching the committed aesthetic register",
-    "purpose": "",
-    "alt": "atmospheric background scene",
-    "source": "https://images.pexels.com/photos/7943507/pexels-photo-7943507.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-    "sourcePage": "https://www.pexels.com/photo/kid-in-a-green-shirt-playing-a-matching-game-7943507/",
-    "license": "pexels-license",
-    "attribution": "Nicola Barts via Pexels",
-    "kind": "decorative",
-    "role": "atmospheric-background",
-    "route": null,
-    "sectionId": null,
-    "recordKey": null,
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/macplayer-current-build.svg",
-    "subject": "0.751.0.7511587",
-    "purpose": "",
-    "alt": "0.751.0.7511587",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "macplayer-current-build",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/macplayer-autoupdate.svg",
-    "subject": "Auto-update on game launch",
-    "purpose": "",
-    "alt": "Auto-update on game launch",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "macplayer-autoupdate",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  }
-],
+    {
+      "path": "/images/slots/failed-update.png",
+      "subject": "Abstract editorial drawing of a stalled update bar under a dated stamp, on a slate desk-panel",
+      "purpose": "",
+      "alt": "Abstract drawing of a stalled progress bar under a dated stamp",
+      "source": "https://images.pexels.com/photos/326513/pexels-photo-326513.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "sourcePage": "https://www.pexels.com/photo/turned-on-silver-imac-on-desk-326513/",
+      "license": "pexels-license",
+      "attribution": "Tranmautritam via Pexels",
+      "kind": "decorative",
+      "role": "section-media",
+      "route": "/",
+      "sectionId": "when-update-fails",
+      "recordKey": null,
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null,
+      "treatment": "Set to the side column's width beside the fix cards, drawn entirely in the site's slate palette so the red and green stamps stay the loudest colour on the page"
+    },
+    {
+      "path": "/images/site-atmosphere.png",
+      "subject": "atmospheric scene matching the committed aesthetic register",
+      "purpose": "",
+      "alt": "atmospheric background scene",
+      "source": "https://images.pexels.com/photos/7943507/pexels-photo-7943507.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "sourcePage": "https://www.pexels.com/photo/kid-in-a-green-shirt-playing-a-matching-game-7943507/",
+      "license": "pexels-license",
+      "attribution": "Nicola Barts via Pexels",
+      "kind": "decorative",
+      "role": "atmospheric-background",
+      "route": null,
+      "sectionId": null,
+      "recordKey": null,
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/macplayer-current-build.svg",
+      "subject": "0.751.0.7511587",
+      "purpose": "",
+      "alt": "0.751.0.7511587",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "macplayer-current-build",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/macplayer-autoupdate.svg",
+      "subject": "Auto-update on game launch",
+      "purpose": "",
+      "alt": "Auto-update on game launch",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "macplayer-autoupdate",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    }
+  ],
   "recipeCss": ":root{--background:#14171f;--surface:#1e2230;--surface-alt:#262b3a;--text:#eceef6;--muted:#a7adbd;--accent:#ff5c46;--on-accent:#170b08;--secondary:#3ecf9c;--line:#313848;--radius:14px;--radius-small:10px;--stamp-border:2px}body{background:var(--background);color:var(--text);font-family:'Instrument Sans',sans-serif;line-height:1.6}h1,h2,h3{font-family:'Gabarito',sans-serif;font-weight:700;letter-spacing:-0.01em}.stamp{display:inline-block;border:var(--stamp-border) solid var(--secondary);color:var(--secondary);border-radius:var(--radius-small);padding:2px 10px;font-size:14px;font-weight:600}.stamp-fail{border-color:var(--accent);color:var(--accent)}.ss-primary{background:var(--accent);color:var(--on-accent);border-radius:var(--radius-small);min-height:48px;font-weight:700}.ss-primary[aria-disabled='true']{opacity:.55}.ss-primary:hover{background:#ff735f}.ss-primary:active{background:#e64c37}a{color:var(--secondary)}a:hover{text-decoration-thickness:2px}:focus-visible{outline:3px solid var(--secondary);outline-offset:2px}@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}",
   "qualityContractVersion": "site-factory-v2.1@2.1.0",
   "runtimeCapabilityTruth": {
-  "executableCapabilityIds": [
-    "reference-query"
+    "executableCapabilityIds": [
+      "reference-query"
+    ],
+    "authE2E": false,
+    "billingE2E": false,
+    "backendMode": "WORKER_REQUIRED"
+  },
+  "fontLinks": [
+    "https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;700&display=swap",
+    "https://fonts.googleapis.com/css2?family=Gabarito:wght@400;700&display=swap"
   ],
-  "authE2E": false,
-  "billingE2E": false,
-  "backendMode": "WORKER_REQUIRED"
-},
-  "fontLinks": ["https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;700&display=swap","https://fonts.googleapis.com/css2?family=Gabarito:wght@400;700&display=swap"],
   "ogImage": "/images/slots/failed-update.png",
   "brandLogo": "/brand/logo.svg",
   "footerGroups": [
-  {
-    "title": "Guide",
-    "links": [
-      {
-        "label": "Quick fix",
-        "href": "/"
-      },
-      {
-        "label": "Version History",
-        "href": "/updates/"
-      }
-    ]
-  },
-  {
-    "title": "Reach us",
-    "links": [
-      {
-        "label": "Contact & report an outdated step",
-        "href": "/contact/"
-      }
-    ]
-  },
-  {
-    "title": "Trust",
-    "links": [
-      {
-        "label": "Privacy Policy",
-        "href": "/privacy/"
-      },
-      {
-        "label": "Terms of Use",
-        "href": "/terms/"
-      },
-      {
-        "label": "Cookie Policy",
-        "href": "/cookies/"
-      }
-    ]
-  }
-],
+    {
+      "title": "Guide",
+      "links": [
+        {
+          "label": "Quick fix",
+          "href": "/"
+        },
+        {
+          "label": "Version History",
+          "href": "/updates/"
+        }
+      ]
+    },
+    {
+      "title": "Reach us",
+      "links": [
+        {
+          "label": "Contact & report an outdated step",
+          "href": "/contact/"
+        }
+      ]
+    },
+    {
+      "title": "Trust",
+      "links": [
+        {
+          "label": "Privacy Policy",
+          "href": "/privacy/"
+        },
+        {
+          "label": "Terms of Use",
+          "href": "/terms/"
+        },
+        {
+          "label": "Cookie Policy",
+          "href": "/cookies/"
+        }
+      ]
+    }
+  ],
   "footerNote": "Independent player guide — not affiliated with, sponsored by, or endorsed by Roblox Corporation. Roblox is a trademark of its owner, used descriptively. Steps are tested on macOS and dated on each page; they are guides, not official support."
 }
