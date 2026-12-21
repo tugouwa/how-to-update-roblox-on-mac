@@ -834,5 +834,8 @@
       ]
     }
   ],
-  "footerNote": "Independent player guide — not affiliated with, sponsored by, or endorsed by Roblox Corporation. Roblox is a trademark of its owner, used descriptively. Steps are tested on macOS and dated on each page; they are guides, not official support."
+  "footerNote": "Independent player guide — not affiliated with, sponsored by, or endorsed by Roblox Corporation. Roblox is a trademark of its owner, used descriptively. Steps are tested on macOS and dated on each page; they are guides, not official support.",
+  "analyticsTags": {
+    "ga4": "G-M2CD3V3R6F"
+  }
 }
