@@ -255,6 +255,40 @@ export async function handleContact(request, env, url) {
   return jsonResponse(200, { ok: true });
 }
 
+// POST /api/_site/events — the page's first-party measurement kit reports one
+// event {name, path, props, sid}. Storing is best-effort: a write failure or
+// a malformed body answers ok without a 4xx/5xx, because a measurement
+// endpoint that breaks the visitor's tool run is worse than a dropped event.
+/** POST /api/_site/events → {"ok":true} (or {"ok":false} for an unusable body). */
+export async function handleSiteEvent(request, env) {
+  if (request.method !== "POST") {
+    return jsonResponse(405, { error: "method_not_allowed", detail: "POST only" });
+  }
+  let body;
+  try { body = await request.json(); } catch {
+    return jsonResponse(200, { ok: false, dropped: "unreadable_body" });
+  }
+  const name = typeof body?.name === "string" ? body.name.trim().slice(0, 120) : "";
+  if (!name) return jsonResponse(200, { ok: false, dropped: "missing_name" });
+  const path = typeof body?.path === "string" ? body.path.slice(0, 512) : "";
+  const sid = typeof body?.sid === "string" ? body.sid.slice(0, 128) : "";
+  let props = "";
+  if (body?.props && typeof body.props === "object") {
+    try { props = JSON.stringify(body.props).slice(0, 4000); } catch { props = ""; }
+  }
+  if (env.DB) {
+    try {
+      await env.DB.prepare("INSERT INTO shipsite_site_events (name, path, sid, props) VALUES (?1, ?2, ?3, ?4)")
+        .bind(name, path, sid, props)
+        .run();
+    } catch (error) {
+      console.warn(`site-event-write-failed: ${error?.message ?? error}`);
+      return jsonResponse(200, { ok: false, dropped: "storage" });
+    }
+  }
+  return jsonResponse(200, { ok: true });
+}
+
 export default {
   async fetch(request, env, ctx) {
     const secureUrl = httpsRedirectFor(request.url);
@@ -262,6 +296,9 @@ export default {
     const requestUrl = new URL(request.url);
     if (requestUrl.pathname === "/api/_site/contact") {
       return handleContact(request, env, requestUrl);
+    }
+    if (requestUrl.pathname === "/api/_site/events") {
+      return handleSiteEvent(request, env);
     }
     const canonical = publicHostRedirect(request, env);
     if (canonical) return Response.redirect(canonical, 308);
