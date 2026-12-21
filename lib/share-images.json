@@ -1,1 +1,8 @@
-{}
+{
+  "/images/slots/failed-update.png": {
+    "src": "/images/derived/share/slots/failed-update.2bddc547.1200x630.jpg",
+    "width": 1200,
+    "height": 630,
+    "sha": "2bddc54729a56a2c12c8942f1b10efc1a5ce55f8947e942b52c965d1f63259a7"
+  }
+}

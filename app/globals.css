@@ -1,45 +1,444 @@
+@import url("https://fonts.googleapis.com/css2?family=Gabarito:wght@400;500;600;700;800;900&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap");
 @import "tailwindcss";
 @import "./frame-theme.css";
 
-/* This site's stylesheet. It is the site's own file: its engineer writes the
-   look here (the :root colour, font, radius and motion values, the base
-   styles, anything else). The geometry is the platform's: app/frame.css
-   (imported first, by app/layout.tsx and components/Layout.tsx) sets the
-   page's lines, the spacing and type scale and the control sizes, and the
-   line above adds its names beside Tailwind's own (p-group, gap-related,
-   text-2, max-w-content; app/frame-theme.css lists them). The block below names Tailwind colour and
-   radius utilities after the site's CSS variables (bg-accent → var(--accent),
-   rounded-control → var(--radius-control), …); a variable the site does not
-   define paints nothing. Rename, extend or delete it as the design needs. */
-@theme inline {
-  --color-background: var(--background);
-  --color-surface: var(--surface);
-  --color-surface-alt: var(--surface-alt);
-  --color-foreground: var(--text);
-  --color-muted: var(--text-muted);
-  --color-line: var(--line);
-  --color-accent: var(--accent);
-  --color-accent-ink: var(--accent-ink);
-  --color-on-accent: var(--on-accent);
-  --color-accent-soft: var(--accent-soft);
-  --color-accent-line: var(--accent-line);
-  --color-secondary: var(--secondary);
-  --color-secondary-ink: var(--secondary-ink);
-  --color-secondary-soft: var(--secondary-soft);
-  --color-secondary-line: var(--secondary-line);
-  --color-ok: var(--ok);
-  --color-warn: var(--warn);
-  --color-bad: var(--bad);
-  --color-ok-ink: var(--ok-ink);
-  --color-warn-ink: var(--warn-ink);
-  --color-bad-ink: var(--bad-ink);
-  --color-ok-soft: var(--ok-soft);
-  --color-warn-soft: var(--warn-soft);
-  --color-bad-soft: var(--bad-soft);
-  --color-ok-line: var(--ok-line);
-  --color-warn-line: var(--warn-line);
-  --color-bad-line: var(--bad-line);
+/* =====================================================================
+   How to Update Roblox on Mac — the site's own look.
+   Direction: "dated build stamp". A dark slate desk; one signal-red primary;
+   green "Checked" stamps as the only recurring colour; Gabarito display over
+   Instrument Sans text. Geometry stays the platform's (app/frame.css); this
+   sheet paints colour, type, controls and motion.
+   ===================================================================== */
 
-  --radius-panel: var(--radius);
-  --radius-control: var(--radius-control);
+:root {
+  --background: #14171f;
+  --surface: #1e2230;
+  --surface-alt: #262b3a;
+  --text: #eceef6;
+  --text-muted: #a7adbd;
+  --accent: #ff5c46;
+  --accent-hover: #ff735f;
+  --accent-active: #e64c37;
+  --accent-soft: rgba(255, 92, 70, 0.14);
+  --accent-line: rgba(255, 92, 70, 0.6);
+  --on-accent: #170b08;
+  --secondary: #3ecf9c;
+  --on-secondary: #0b1410;
+  --secondary-soft: rgba(62, 207, 156, 0.12);
+  --secondary-line: rgba(62, 207, 156, 0.5);
+  --ok: #3ecf9c;
+  --ok-soft: rgba(62, 207, 156, 0.12);
+  --ok-line: rgba(62, 207, 156, 0.5);
+  --warn: #f0b429;
+  --warn-soft: rgba(240, 180, 41, 0.14);
+  --warn-line: rgba(240, 180, 41, 0.55);
+  --bad: #ff5c46;
+  --bad-soft: rgba(255, 92, 70, 0.14);
+  --bad-line: rgba(255, 92, 70, 0.6);
+  --line: #313848;
+  --line-strong: #666f85;
+  --radius: 14px;
+  --radius-control: 10px;
+  --footer-ground: #10131a;
+  --pad-panel: clamp(1.25rem, 1.05rem + 0.6vw, 1.75rem);
+  --pad-card: 1.25rem 1.375rem;
+  --motion-ease: cubic-bezier(0.3, 0, 0.2, 1);
+}
+
+html { color-scheme: dark; }
+
+body {
+  margin: 0;
+  background: var(--background);
+  color: var(--text);
+  font-family: "Instrument Sans", system-ui, sans-serif;
+  font-size: 1.0625rem;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+h1, h2, h3, h4 {
+  font-family: "Gabarito", "Instrument Sans", sans-serif;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  text-wrap: balance;
+}
+
+p, li, figcaption, dd, summary { text-wrap: pretty; }
+
+a {
+  color: var(--secondary);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+a:hover { text-decoration-thickness: 2px; }
+
+:focus-visible { outline: 3px solid var(--secondary); outline-offset: 2px; }
+::selection { background: var(--secondary); color: var(--on-secondary); }
+
+/* ---- Skip link ----------------------------------------------------- */
+
+.ss-skip {
+  position: absolute;
+  inline-size: 1px;
+  block-size: 1px;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+.ss-skip:focus-visible {
+  position: fixed;
+  inset-block-start: 12px;
+  inset-inline-start: 12px;
+  z-index: 60;
+  inline-size: auto;
+  block-size: auto;
+  clip-path: none;
+  margin: 0;
+  padding: 12px 18px;
+  background: var(--surface);
+  color: var(--text);
+  border-radius: var(--radius-control);
+  font-weight: 600;
+  text-decoration: none;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.45);
+}
+
+/* ---- Header --------------------------------------------------------- */
+
+.ss-header-row { padding-block: 12px; align-items: center; }
+
+.ss-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--text);
+  text-decoration: none;
+}
+.ss-brand:hover { text-decoration: none; }
+.ss-brand-mark { display: inline-flex; }
+.ss-brand-mark img, .ss-brand-mark svg { display: block; width: 30px; height: 30px; }
+.ss-brand-name {
+  font-family: "Gabarito", "Instrument Sans", sans-serif;
+  font-weight: 800;
+  font-size: 1.0625rem;
+  letter-spacing: -0.01em;
+  white-space: nowrap;
+}
+
+.ss-header-nav { display: flex; align-items: center; gap: 18px; }
+.ss-header-nav a {
+  font-size: 0.9375rem;
+  font-weight: 500;
+  color: var(--text-muted);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+  white-space: nowrap;
+}
+.ss-header-nav a:hover { color: var(--text); text-decoration-thickness: 2px; }
+.ss-header-nav a[aria-current="page"] { color: var(--secondary); text-decoration-thickness: 2px; }
+
+/* The kit folds the row's links into a drawer when the header is narrow; this
+   site's nav is short, so the links stay and stack under the brand instead
+   (design: brand row, link row) — the kit's drawer rule is overridden here. */
+@container ss-nav (width < 60rem) {
+  .ss-header-row > .ss-header-nav { display: flex; }
+}
+@media (max-width: 640px) {
+  .ss-header-row { flex-wrap: wrap; row-gap: 2px; padding-block: 10px; }
+  .ss-header-nav { order: 3; flex-basis: 100%; margin-inline-start: 0; gap: 16px; padding-block-start: 4px; }
+}
+
+/* ---- Footer ---------------------------------------------------------- */
+
+.ss-footer { background: var(--footer-ground); color: var(--text-muted); }
+.ss-footer-title {
+  margin: 0 0 12px;
+  font-family: "Gabarito", "Instrument Sans", sans-serif;
+  font-weight: 700;
+  font-size: 1rem;
+  color: var(--text);
+}
+.ss-footer-group ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.ss-footer a { color: var(--text-muted); text-decoration: none; }
+.ss-footer a:hover { color: var(--text); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.ss-footer-small { color: var(--text-muted); font-size: 0.9rem; max-inline-size: 75ch; }
+.ss-footer-small p { margin: 0; }
+
+/* ---- Buttons ---------------------------------------------------------- */
+
+.ss-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-block-size: 48px;
+  padding: 12px 24px;
+  box-sizing: border-box;
+  background: var(--accent);
+  color: var(--on-accent);
+  border: 2px solid transparent;
+  border-radius: var(--radius-control);
+  font: inherit;
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 150ms var(--motion-ease), border-color 150ms var(--motion-ease);
+}
+.ss-primary:hover { background: var(--accent-hover); border-color: var(--accent-line); }
+.ss-primary:active { background: var(--accent-active); border-color: transparent; }
+.ss-primary[aria-disabled="true"], .ss-primary:disabled { opacity: 0.55; cursor: not-allowed; }
+.ss-primary[aria-disabled="true"]:hover { background: var(--accent); border-color: transparent; }
+
+.ss-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-block-size: 44px;
+  padding: 10px 20px;
+  box-sizing: border-box;
+  background: transparent;
+  color: var(--text);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-control);
+  font: inherit;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  transition: border-color 150ms var(--motion-ease), background-color 150ms var(--motion-ease), box-shadow 150ms var(--motion-ease);
+}
+.ss-secondary:hover {
+  border-color: var(--secondary);
+  box-shadow: inset 0 0 0 1px var(--secondary);
+  background: var(--secondary-soft);
+}
+.ss-secondary:active { background: var(--secondary-soft); border-color: var(--secondary); }
+
+/* ---- Checked stamp ----------------------------------------------------- */
+
+.ss-stamp {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 3px 10px;
+  border: 2px solid var(--secondary);
+  border-radius: var(--radius-control);
+  background: var(--secondary-soft);
+  box-shadow: inset 0 0 0 1px rgba(8, 18, 13, 0.35);
+  color: var(--secondary);
+  font-size: 0.9rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  font-variant-numeric: tabular-nums;
+  text-transform: capitalize;
+  animation: stamp-settle 150ms var(--motion-ease) 1;
+}
+.ss-stamp[data-status="expired"] { border-color: var(--accent); background: var(--accent-soft); color: var(--accent); }
+.ss-stamp[data-status="unconfirmed"] { border-color: var(--warn); background: var(--warn-soft); color: var(--warn); }
+@keyframes stamp-settle {
+  from { transform: scale(0.97); opacity: 0.6; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+/* ---- Tool board --------------------------------------------------------- */
+
+.ss-tool {
+  background: var(--surface);
+  border: 0;
+  border-radius: var(--radius);
+}
+.board-controls { display: flex; flex-direction: column; gap: 12px; }
+.board-label { font-weight: 600; font-size: 0.9rem; color: var(--text-muted); }
+.board-run { inline-size: 100%; }
+.board-answer { display: flex; flex-direction: column; gap: 16px; min-inline-size: 0; }
+
+@container ss-tool (width >= 46rem) {
+  .board .ss-tool-body[data-split] { grid-template-columns: minmax(0, 1.9fr) minmax(0, 1fr); }
+}
+@media (max-width: 640px) {
+  .board .ss-tool-body { display: flex; flex-direction: column; }
+  .board .board-controls { order: 1; }
+  .board .board-answer { order: 2; }
+}
+
+/* ---- Select and inputs --------------------------------------------------- */
+
+.ss-select {
+  appearance: none;
+  inline-size: 100%;
+  box-sizing: border-box;
+  min-block-size: 44px;
+  padding: 10px 40px 10px 14px;
+  background-color: var(--surface-alt);
+  color: var(--text);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-control);
+  font: inherit;
+  cursor: pointer;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8' fill='none'%3E%3Cpath d='M1 1.5 6 6.5 11 1.5' stroke='%23a7adbd' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 14px center;
+  transition: border-color 150ms var(--motion-ease);
+}
+.ss-select:hover { border-color: var(--secondary-line); }
+.ss-select[data-empty="true"] { color: var(--text-muted); }
+
+/* ---- Matched fix panel ---------------------------------------------------- */
+
+.ss-fix {
+  background: var(--surface-alt);
+  border-radius: var(--radius-control);
+  border-inline-start: 3px solid var(--secondary);
+  padding: 16px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  animation: fix-in 200ms var(--motion-ease) 1;
+}
+.ss-fix h3 { margin: 0; color: var(--secondary); font-size: 1.0625rem; }
+.ss-fix p { margin: 0; }
+.ss-fix-note { color: var(--text-muted); font-size: 0.9rem; }
+.ss-fix-error { border-inline-start-color: var(--accent); }
+.ss-fix-error h3 { color: var(--accent); }
+@keyframes fix-in {
+  from { opacity: 0; transform: translateY(4px); }
+  to { opacity: 1; transform: none; }
+}
+
+/* ---- Tables ---------------------------------------------------------------- */
+
+table.ss-table { inline-size: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+/* Tighter cells than the kit's --space-s: the board's four columns (incl. the
+   unbreakable version-build string) fit their part at 1440 with no 11px spill. */
+.ss-table th, .ss-table td { padding: 10px 13px; }
+.ss-table th { color: var(--text-muted); font-size: 0.9rem; font-weight: 600; letter-spacing: 0.01em; text-align: start; }
+.ss-table td:first-child { font-weight: 600; }
+.ss-table th.ss-col-checked, .ss-table td.ss-col-checked { white-space: nowrap; }
+.ss-table td.ss-col-build-upload { white-space: nowrap; }
+.ss-status-table .ss-table-note { margin: 0 0 10px; }
+.ss-table-wrap { min-inline-size: 0; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+/* Narrow screens restack each row into labelled lines; the build hash keeps one line */
+@media (max-width: 720px) {
+  .ss-table thead { position: absolute; inline-size: 1px; block-size: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  .ss-table, .ss-table tbody, .ss-table tr, .ss-table td { display: block; inline-size: auto; }
+  .ss-table tr { padding: 14px 0; }
+  .ss-table tr + tr { border-top: 1px solid var(--line); }
+  .ss-table td { padding: 3px 0; }
+  .ss-table td::before { content: attr(data-label); display: block; color: var(--text-muted); font-size: 0.8125rem; font-weight: 500; margin: 2px 0 1px; }
+  .ss-table td.ss-col-status::before, .ss-table td.ss-col-checked::before { margin-block-start: 8px; }
+}
+.ss-table-note { margin: 8px 0 0; color: var(--text-muted); font-size: 0.9rem; }
+
+/* ---- Sticky status strip ----------------------------------------------------- */
+
+.ss-strip {
+  position: sticky;
+  top: 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  background: var(--surface);
+  border-radius: var(--radius);
+  padding: var(--pad-panel);
+}
+.ss-strip p { margin: 0; color: var(--text-muted); font-size: 0.9375rem; }
+
+/* ---- Cards --------------------------------------------------------------------- */
+
+.ss-cards > * { background: var(--surface); border-radius: var(--radius); padding: var(--pad-card); }
+.ss-card h3 { margin: 0 0 8px; font-size: 1.0625rem; }
+.ss-card p { margin: 0; color: var(--text); }
+
+.ss-split-media { display: grid; gap: 20px; grid-template-columns: 1fr; align-items: start; }
+@container ss-line (width >= 46rem) {
+  .ss-split-media { grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); }
+}
+
+/* ---- Figure ------------------------------------------------------------------------ */
+
+figure { margin: 0; }
+.ss-figure { display: flex; flex-direction: column; gap: 8px; }
+.ss-figure img { display: block; inline-size: 100%; block-size: auto; border-radius: var(--radius); }
+.ss-figure figcaption { color: var(--text-muted); font-size: 0.9rem; }
+.ss-figure-credit { margin-block-start: -4px; }
+.ss-figure-credit a { color: var(--text-muted); }
+
+/* ---- Forms ---------------------------------------------------------------------------- */
+
+.ss-form-panel {
+  background: var(--surface);
+  border-radius: var(--radius);
+  padding: var(--pad-panel);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.ss-form-field { display: flex; flex-direction: column; gap: 6px; }
+.ss-form-field > label { font-weight: 600; font-size: 0.9rem; color: var(--text-muted); }
+.ss-input, .ss-textarea {
+  appearance: none;
+  inline-size: 100%;
+  box-sizing: border-box;
+  min-block-size: 44px;
+  padding: 10px 14px;
+  background: var(--surface-alt);
+  color: var(--text);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-control);
+  font: inherit;
+  transition: border-color 150ms var(--motion-ease);
+}
+.ss-textarea { min-block-size: 132px; resize: vertical; }
+.ss-input:hover, .ss-textarea:hover, .ss-select:hover { border-color: var(--secondary-line); }
+.ss-input::placeholder, .ss-textarea::placeholder { color: var(--text-muted); }
+.ss-form-status { margin: 0; min-block-size: 1.4em; font-size: 0.9rem; }
+.ss-form-status[data-ok="true"] { color: var(--secondary); }
+.ss-form-status[data-ok="false"] { color: var(--accent); }
+.ss-form-note { margin: 0; font-size: 0.9rem; color: var(--text-muted); }
+
+/* ---- Hero and section type --------------------------------------------------------------- */
+
+.ss-hero-head h1 { font-size: clamp(1.75rem, 1.3rem + 1.8vw, 2.75rem); line-height: 1.1; }
+.ss-hero-intro { color: var(--text-muted); max-inline-size: 75ch; }
+
+ul.ss-points > li::before { color: var(--secondary); }
+ol.ss-points > li::before { color: var(--text-muted); background: var(--surface-alt); }
+
+.ss-faq summary::marker { color: var(--secondary); }
+
+.ss-legal-date { margin: 0; color: var(--text-muted); font-size: 0.9rem; }
+
+/* Legal pages read as one document: every section — the item sections the kit
+   already centres and the plain ones whose copy is only a paragraph — shares
+   the kit's centred reading measure, so the page's left edge never jumps. */
+.ss-legal .ss-hero .ss-container,
+.ss-legal .ss-section[data-reading]:not([data-brief]) > .ss-container,
+.ss-legal .ss-section:not([data-reading]) > .ss-container {
+  inline-size: min(100%, var(--ss-measure));
+  margin-inline: auto;
+}
+
+.ss-closing-actions { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; align-items: center; }
+
+/* ---- Motion safety ---------------------------------------------------------------------------- */
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
 }

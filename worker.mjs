@@ -196,10 +196,73 @@ async function retainedStyle(request, response, env, ctx) {
   return response;
 }
 
+// ---------------------------------------------------------------------------
+// The site's own API: POST /api/_site/contact — the contact form on /contact/.
+// Writes one row to D1 (binding DB, table shipsite_contact_messages) behind a
+// fixed per-IP rate limit; anything else on /api/ falls through to the static
+// assets, so a visitor who opens an API address gets a page, never raw JSON.
+// ---------------------------------------------------------------------------
+
+const CONTACT_RATE_LIMIT = 5;
+const CONTACT_RATE_WINDOW_MS = 10 * 60 * 1000;
+const contactHits = new Map();
+
+function jsonResponse(status, payload, extraHeaders = {}) {
+  return new Response(JSON.stringify(payload), {
+    status,
+    headers: { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "no-store", ...extraHeaders },
+  });
+}
+
+/** POST /api/_site/contact → {"ok":true} or 400/429/503 JSON; a GET goes to the form page. */
+export async function handleContact(request, env, url) {
+  if (request.method === "GET" || request.method === "HEAD") {
+    const headers = new Headers({ Location: new URL("/contact/", url).toString() });
+    if (env.SHIPSITE_ENVIRONMENT === "preview") headers.set("X-Robots-Tag", "noindex, nofollow");
+    return new Response(null, { status: 303, headers });
+  }
+  if (request.method !== "POST") {
+    return jsonResponse(405, { error: "method_not_allowed", detail: "POST only", message: "This endpoint takes POST requests only." });
+  }
+  if (!env.DB) return jsonResponse(503, { error: "storage_unavailable", detail: "contact store not bound", message: "The message store is not connected yet." });
+  const ip = request.headers.get("CF-Connecting-IP") ?? "unknown";
+  const now = Date.now();
+  const recent = (contactHits.get(ip) ?? []).filter((time) => now - time < CONTACT_RATE_WINDOW_MS);
+  if (recent.length >= CONTACT_RATE_LIMIT) {
+    contactHits.set(ip, recent);
+    return jsonResponse(429, { error: "rate_limited", detail: "try again later", message: "Too many messages sent just now — try again later." }, { "Retry-After": "600" });
+  }
+  let body;
+  try { body = await request.json(); } catch {
+    return jsonResponse(400, { error: "invalid_input", detail: "body", message: "The form data could not be read." });
+  }
+  const name = typeof body?.name === "string" ? body.name.trim().slice(0, 200) : "";
+  const email = typeof body?.email === "string" ? body.email.trim().slice(0, 320) : "";
+  const message = typeof body?.message === "string" ? body.message.trim().slice(0, 5000) : "";
+  const failed = !email ? "email" : !message ? "message" : "";
+  if (failed) {
+    return jsonResponse(400, { error: "invalid_input", detail: failed, message: failed === "email" ? "An email address is needed so a reply can reach you." : "The message itself is missing." });
+  }
+  contactHits.set(ip, [...recent, now]);
+  try {
+    await env.DB.prepare("INSERT INTO shipsite_contact_messages (name, email, message) VALUES (?1, ?2, ?3)")
+      .bind(name, email, message)
+      .run();
+  } catch (error) {
+    console.warn(`contact-write-failed: ${error?.message ?? error}`);
+    return jsonResponse(503, { error: "storage_unavailable", detail: "write", message: "The message could not be stored — try again shortly." });
+  }
+  return jsonResponse(200, { ok: true });
+}
+
 export default {
   async fetch(request, env, ctx) {
     const secureUrl = httpsRedirectFor(request.url);
     if (secureUrl) return new Response(null, { status: httpsRedirectStatus(request.method), headers: { Location: secureUrl, "Cache-Control": "public, max-age=3600" } });
+    const requestUrl = new URL(request.url);
+    if (requestUrl.pathname === "/api/_site/contact") {
+      return handleContact(request, env, requestUrl);
+    }
     const canonical = publicHostRedirect(request, env);
     if (canonical) return Response.redirect(canonical, 308);
     const response = await retainedStyle(request, await env.ASSETS.fetch(request), env, ctx);

@@ -1,54 +1,68 @@
-// The words the site's own code writes, in every language the site serves.
-//
-// Page copy lives in content/*.json. Everything else a visitor reads comes
-// from here: a tool's labels, buttons, placeholders, progress and result
-// states, error messages and their fixes, aria-labels, the header's and the
-// footer's own words. A component never writes a sentence inline.
-//
-// How a page uses it: the page (a server component) knows its language
-// (the resolved locale's code, or siteConfig.language) and passes
-// `uiStringsFor(language)` to its "use client" tool as a prop; the tool
-// renders `t.someKey`. This module imports nothing, so a client component
-// that does import it ships only these strings, never lib/site-config.json.
-// A new language is then a data change: add its entry below and its pages
-// under /{code}/, and no component changes.
-//
-// The site's to write and extend: the starter ships it empty.
+// The site's own words for its chrome, its tool and its states, keyed and
+// returned in the page's language: a client component never writes copy itself
+// and never imports lib/site-config — it receives `t` (this record) as a prop.
 
-/** Every string the site's code uses, in the primary language. */
-const primary = {
-  // toolStart: "Start",
-  // toolErrorTooLarge: "This file is over {limit}. Trim it or pick a smaller one.",
-} satisfies Record<string, string>;
+export type UiStrings = Record<string, string>;
 
-export type UiStringKey = keyof typeof primary;
-export type UiStrings = Record<UiStringKey, string>;
+const en: UiStrings = {
+  // Chrome
+  skipToContent: "Skip to content",
+  primaryNav: "Primary",
 
-/** Each secondary language, keyed by its locale code ("es", "pt"). Written
- * for that market, not translated word for word: its examples, units and
- * genres are the ones its visitors know. A key left out shows the primary
- * text, which QA reports on that locale's pages. */
-const translations: Record<string, Partial<UiStrings>> = {
+  // Build board (the home tool)
+  boardLabel: "Mac client build status board",
+  boardHint: "Pick the symptom you see on your Mac — the matching fix appears under the table.",
+  symptomLabel: "What is happening?",
+  symptomLoop: "The update screen loops",
+  symptomNoOpen: "The app won't open at all",
+  symptomFails: "The update fails mid-download",
+  symptomToday: "Just want today's build",
+  findFix: "Find my fix",
+  fixHeading: "Suggested fix",
+  fixLoopTitle: "Break the update loop",
+  fixLoopBody: "Quit Roblox, drag the app from Applications to Trash, and install a fresh copy from the Roblox website. The reinstall clears the cached files the loop keeps re-reading, and the update screen stops coming back.",
+  fixNoOpenTitle: "Reinstall to get it opening",
+  fixNoOpenBody: "Drag the app from Applications to Trash, download the installer again from the Roblox website, and sign in. Your account, avatar and items live on Roblox's servers — reinstalling removes nothing.",
+  fixFailsTitle: "Turn off your VPN",
+  fixFailsBody: "Switch off any VPN and run the update again — most failed Mac updates are the VPN interfering with Roblox's servers.",
+  fixTodayTitle: "The table above is today's build",
+  fixTodayBody: "The row dated most recently is the exact build Roblox's version service was serving on that date. Launch any game and the client settles onto the same build on its own — nothing on your Mac needs changing.",
+  fixNoMatch: "That symptom has no tested fix on this page yet — pick one from the list.",
+  stampChecked: "Checked {date}",
+  statusStripLabel: "Current build status",
+  asideLink: "See the version history",
+  tableLastChecked: "Last checked",
+
+  // Closing bands
+  closingTitle: "Pick your symptom and get back past the update",
+  closingLine: "The board re-checks the build table every time we publish, and every check is dated — pick what your Mac shows and the matched fix appears under it.",
+  faqSectionTitle: "Questions about the history",
+  updatesClosingTitle: "Fix the update from the quick-fix page",
+  updatesClosingLine: "The home page carries the same build table with the symptom finder beside it: pick what your Mac shows and the matched fix appears under the table.",
+  legalUpdated: "Last updated",
+  imageCredit: "Photo: Pexels",
+
+  // Contact form
+  contactName: "Your name (optional)",
+  contactEmail: "Your email (for a reply)",
+  contactEmailPlaceholder: "you@example.com",
+  contactMessage: "What stopped working?",
+  contactMessagePlaceholder: "The step you followed, the exact message you saw, and what happened instead.",
+  contactSubmit: "Send report",
+  contactSending: "Sending…",
+  contactClosingTitle: "Write the report now",
+  contactClosingLine: "The form at the top of this page is the fastest way to reach the owner — the more specific the message, the faster the page gets re-checked.",
+  contactStatusSent: "Thanks — your report is stored. The owner reads these messages and re-checks the page.",
+  contactStatusError: "The report could not be stored. Please try again in a moment.",
+  contactStatusInvalid: "Write what stopped working, and add an email so we can reply.",
+  contactFormNote: "Only what you write here is stored, so the owner can read and answer it.",
+  contactPrivacyLink: "Privacy Policy",
 };
 
-/** The strings of one language, the primary text filling any key it lacks. */
-export function uiStringsFor(language: string): UiStrings {
-  const code = (language || "").trim().toLowerCase();
-  const own = translations[code] ?? translations[code.split("-")[0]] ?? {};
-  return { ...primary, ...own } as UiStrings;
-}
+const strings: Record<string, UiStrings> = { en };
 
-/** Fill "{name}" slots: formatMessage(t.toolErrorTooLarge, { limit: "50 MB" }). */
-export function formatMessage(template: string, values: Record<string, string | number>): string {
-  return template.replace(/\{(\w+)\}/g, (slot, name: string) => (name in values ? String(values[name]) : slot));
-}
+export type UiLanguage = keyof typeof strings;
 
-/** A number as this language writes it (1,234.5 or 1.234,5). */
-export function formatNumber(value: number, language: string, options?: Intl.NumberFormatOptions): string {
-  return new Intl.NumberFormat(language || "en", options).format(value);
-}
-
-/** A price in its own currency, as this language writes it (R$ 29,90, 9,99 €). */
-export function formatPrice(amount: number, currency: string, language: string): string {
-  return new Intl.NumberFormat(language || "en", { style: "currency", currency }).format(amount);
+export function uiStringsFor(language?: string): UiStrings {
+  return strings[language ?? "en"] ?? strings.en;
 }
