@@ -419,6 +419,10 @@ figure { margin: 0; }
 ul.ss-points > li::before { color: var(--secondary); }
 ol.ss-points > li::before { color: var(--text-muted); background: var(--surface-alt); }
 
+/* The FAQ separates its rows with space and the +/− marker, not hairlines:
+   the kit's row rules read --line, so scoping it to transparent removes the
+   rules here only — real tables and form fields keep the token. */
+.ss-faq { --line: transparent; }
 .ss-faq summary::marker { color: var(--secondary); }
 
 .ss-legal-date { margin: 0; color: var(--text-muted); font-size: 0.9rem; }
