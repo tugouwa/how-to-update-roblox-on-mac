@@ -1,0 +1,10 @@
+{
+  "available": [
+    "/images/site-atmosphere.png",
+    "/images/slots/failed-update.png",
+    "/images/vision-manifest.json",
+    "/images/entities/macplayer-current-build.svg",
+    "/images/entities/macplayer-autoupdate.svg"
+  ],
+  "missing": []
+}

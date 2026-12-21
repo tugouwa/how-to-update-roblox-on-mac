@@ -1,0 +1,67 @@
+{
+  "title": "Privacy Policy — How to Update Roblox on Mac",
+  "description": "What this site collects, what it never asks for, and how to have a message you sent removed. Short and in plain language.",
+  "h1": "Privacy Policy",
+  "heroText": "This site is a reading site: it publishes a guide and a version history and asks for nothing in return. There are no accounts here. The only data the site receives is what you type into the contact form and the basic server records described below.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "what-we-collect",
+      "title": "What the site collects",
+      "body": "Two things, and nothing else:",
+      "items": [
+        {
+          "title": "Your contact messages",
+          "body": "If you write through the form on the contact page, the site's own backend keeps the message so the owner can read and answer it. We keep only what you wrote: no email address is required beyond what you choose to include in the message."
+        },
+        {
+          "title": "Basic server records",
+          "body": "Like nearly every website, the server that serves these pages records standard technical entries such as the requested address, time, and browser type, to keep the site working and to spot abuse. These records are not used to build profiles."
+        }
+      ]
+    },
+    {
+      "id": "what-we-never-collect",
+      "title": "What the site never asks for",
+      "body": "This site never asks for your Roblox password, a login code, or any account credential. No step on this site requires signing in, and no page collects payment details. If a page ever asks you for a Roblox password, it is not this site.",
+      "items": [
+        {
+          "title": "No accounts",
+          "body": "You can read every page, including the full guide on the home page, without signing up for anything."
+        },
+        {
+          "title": "No ad tracking",
+          "body": "The site runs no advertising and no cross-site tracking pixels. Cookie use is limited and described on the cookies page."
+        }
+      ]
+    },
+    {
+      "id": "third-party-links",
+      "title": "Links to other sites",
+      "body": "The guide links to official Roblox pages and, where a step comes from a published source, to that source. Those sites have their own privacy practices, and what happens there is governed by their policies, not this one."
+    },
+    {
+      "id": "deletion-requests",
+      "title": "Removing a message you sent",
+      "body": "Write through the contact form and say what you sent and roughly when. The owner deletes contact messages on request; there is no account to delete because none exists."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "headline": "Privacy Policy",
+        "author": {
+          "@type": "Organization",
+          "name": "How to Update Roblox on Mac"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "How to Update Roblox on Mac"
+        },
+        "url": "https://site.example/privacy/"
+      }
+    ]
+  }
+}

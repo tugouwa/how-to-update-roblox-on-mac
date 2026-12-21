@@ -1,0 +1,63 @@
+{
+  "title": "Terms of Use — How to Update Roblox on Mac",
+  "description": "An unofficial fan reference to updating the Roblox client on macOS. Not affiliated with Roblox Corporation. Read the terms before relying on the guide.",
+  "h1": "Terms of Use",
+  "heroText": "By using this site you agree to the terms below. The short version: this is an unofficial fan reference about keeping the Roblox client version current on macOS, published as-is by its owner, with no affiliation to Roblox Corporation.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "what-this-site-is",
+      "title": "What this site is",
+      "body": "How to Update Roblox on Mac is an independent, unofficial reference for players who need to install Roblox on Mac, update it, and fix an update that fails. It is not made by, endorsed by, or affiliated with Roblox Corporation, and Roblox is a trademark of its owner, used here descriptively.",
+      "items": [
+        {
+          "title": "Informational only",
+          "body": "The guide and version history describe what has worked on macOS at the time each page was last checked. Versions change, so a step can stop matching the app on your Mac at any time."
+        },
+        {
+          "title": "No account access",
+          "body": "The site never asks for Roblox credentials and never offers a way to sign in to Roblox. Anyone who asks you for a password in the name of updating Roblox is not this site."
+        }
+      ]
+    },
+    {
+      "id": "acceptable-use",
+      "title": "Using the site",
+      "body": "Read the pages, follow the steps, share the links. What you may not do: republish the guide or the version history wholesale as your own, scrape the pages at volume, or present this site as affiliated with Roblox Corporation.",
+      "items": [
+        {
+          "title": "Your own software",
+          "body": "Updating, reinstalling, or removing Roblox happens in your copy of the app and under Roblox's own terms. This site's instructions do not override them."
+        }
+      ]
+    },
+    {
+      "id": "liability",
+      "title": "No warranty",
+      "body": "The site is provided as-is. The owner works to keep every page accurate and dated, but cannot promise that a step is correct for every Mac model, macOS release, or Roblox build. You follow the steps at your own risk; the owner is not liable for data loss or downtime resulting from them."
+    },
+    {
+      "id": "changes",
+      "title": "Changes to these terms",
+      "body": "The owner may update these terms as the site grows. The date of the current version sits at the bottom of this page, and material changes are noted on the [updates page](/updates/)."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "headline": "Terms of Use",
+        "author": {
+          "@type": "Organization",
+          "name": "How to Update Roblox on Mac"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "How to Update Roblox on Mac"
+        },
+        "url": "https://site.example/terms/"
+      }
+    ]
+  }
+}

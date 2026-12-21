@@ -1,0 +1,52 @@
+{
+  "title": "Cookie Policy — How to Update Roblox on Mac",
+  "description": "This site uses no advertising or tracking cookies. What may be set, why, and how to clear cookies in your browser.",
+  "h1": "Cookie Policy",
+  "heroText": "Short version: this site sets no advertising or tracking cookies. What it may store is listed below, and you can clear it from your browser at any time without losing access to any page.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "cookies-this-site-uses",
+      "title": "Cookies this site may use",
+      "body": "Only what a reading site needs:",
+      "items": [
+        {
+          "title": "Strictly necessary",
+          "body": "A small record tied to the contact form so the site's backend can confirm your message came from the form rather than a bot. It carries no identifier that profiles you."
+        },
+        {
+          "title": "Your privacy choices",
+          "body": "If the site ever shows you a cookie notice, your choice is stored so the notice stops appearing. Nothing else is kept."
+        }
+      ]
+    },
+    {
+      "id": "no-tracking",
+      "title": "No tracking, no ads",
+      "body": "No analytics profiles, no advertising networks, no cross-site identifiers. The [privacy policy](/privacy/) describes the only data this site keeps."
+    },
+    {
+      "id": "clearing-cookies",
+      "title": "Clearing cookies",
+      "body": "Every browser lets you remove stored cookies in its privacy settings. Clearing them does not affect the guide; the pages, including the [contact form](/contact/), are the same either way."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "headline": "Cookie Policy",
+        "author": {
+          "@type": "Organization",
+          "name": "How to Update Roblox on Mac"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "How to Update Roblox on Mac"
+        },
+        "url": "https://site.example/cookies/"
+      }
+    ]
+  }
+}

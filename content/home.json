@@ -1,0 +1,194 @@
+{
+  "title": "How to Update Roblox on Mac — Current Version & Quick Fix",
+  "description": "Roblox on Mac updates itself when you launch a game. See today's Mac client build, the quick fix when the update fails, and when it was last checked.",
+  "h1": "How to Update Roblox on Mac",
+  "heroText": "Roblox on Mac updates automatically the moment you start a game — there is no separate update button to hunt for. So the real question is simpler: is the build on your Mac the one Roblox is serving today, and if the update fails or loops, how do you get past it? The table below shows the exact client build Roblox's version service was handing out when we last checked, and the steps and fixes under it are written for the Mac only. This is an independent player guide, not affiliated with Roblox Corporation. Every release we verify is dated on [Roblox Mac version history](/updates/).",
+  "ctas": [
+    {
+      "label": "Check today's Mac build",
+      "href": "/updates/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "current-version-status",
+      "title": "Current Mac build",
+      "body": "This is the build Roblox's own version service reports for the Mac client, read directly and dated. If your app is newer than this, you launched a game after we checked and Roblox already moved you up.",
+      "table": {
+        "caption": "Mac client build served by Roblox, checked 2026-12-21",
+        "columns": [
+          "Version",
+          "Build upload",
+          "Status",
+          "Checked"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "0.751.0.7511587",
+              "version-946bb971ab374656",
+              "working",
+              "2026-12-21"
+            ],
+            "status": "working",
+            "recordKey": "macplayer-current-build",
+            "evidenceRefs": [
+              "ev_038"
+            ],
+            "observedAt": "2026-12-21",
+            "sourceUrl": "https://clientsettings.roblox.com/v2/client-version/MacPlayer"
+          },
+          {
+            "cells": [
+              "Auto-update on game launch",
+              "No manual update needed",
+              "working",
+              "2026-12-21"
+            ],
+            "status": "working",
+            "recordKey": "macplayer-autoupdate",
+            "evidenceRefs": [
+              "ev_036"
+            ],
+            "observedAt": "2026-12-21",
+            "sourceUrl": "https://www.wikihow.com/Update-Roblox"
+          }
+        ],
+        "lastCheckedAt": "2026-12-21"
+      }
+    },
+    {
+      "id": "update-steps",
+      "title": "How updating works",
+      "body": "Desktop Roblox updates itself inside the launch flow, so the steps are short. What you do depends on whether the app opens at all.",
+      "steps": [
+        {
+          "title": "Open Roblox and press Play",
+          "body": "Launch any game. Before you join, the client checks against Roblox's servers and installs a newer build if one exists. If you get straight into the game, you were already current."
+        },
+        {
+          "title": "Update the app when prompted",
+          "body": "If Roblox stops you with an update screen, let it finish. Don't close the window mid-download; a partially written install is the most common cause of a repeat [Roblox update loop](/updates/)."
+        },
+        {
+          "title": "Reinstall when nothing opens",
+          "body": "If the app is gone, broken, or frozen before the update screen, [reinstall Roblox on Mac](/updates/): drag the app from Applications to Trash, download the installer again from the Roblox website, and sign in. A reinstall also clears the local cache the old build left behind, which is what a corrupted [Roblox cache](/updates/) needs."
+        }
+      ]
+    },
+    {
+      "id": "when-update-fails",
+      "title": "When the update fails",
+      "body": "Most Roblox update failed cases on a Mac come down to the connection, not the app. Work down this list; each fix takes a minute.",
+      "items": [
+        {
+          "title": "Turn off your VPN",
+          "body": "A VPN interferes with the connection to Roblox's servers. Switch it off and try the update again before anything else. The same three fixes are the standard advice in [wikiHow's update guide](https://www.wikihow.com/Update-Roblox), read 2026-12-21."
+        },
+        {
+          "title": "Check your internet connection",
+          "body": "Ethernet or Wi-Fi, confirm the network is actually online. A faulty connection blocks the update even when the app looks fine."
+        },
+        {
+          "title": "Restart your router",
+          "body": "If the app is stuck updating and the first two fixes did nothing, unplug the modem and router, wait at least two minutes, and plug them back in."
+        },
+        {
+          "title": "Break an update loop with a reinstall",
+          "body": "If Roblox is stuck updating in a loop — update screen, restart, update screen again — quit the app, delete it from Applications, and install fresh. This clears the cached files the loop keeps re-reading."
+        }
+      ],
+      "image": {
+        "src": "/images/slots/failed-update.png",
+        "alt": "A Mac on a desk showing a Roblox update screen that will not finish",
+        "credit": "Stock photo to be sourced by design",
+        "sourceUrl": "https://www.pexels.com/"
+      }
+    },
+    {
+      "id": "faq",
+      "title": "Questions players ask",
+      "body": "These are the questions Mac players actually search when an update goes wrong. The answers stay short and dated; anything the page already answers above is not repeated here."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Do I have to update Roblox on Mac manually?",
+      "answer": "No. The Mac client checks for a newer build every time you launch a game and installs it before you join. There is no update button inside the app and no separate updater to run. The only manual action is a reinstall when the app itself is broken."
+    },
+    {
+      "question": "Why is Roblox stuck updating or looping on my Mac?",
+      "answer": "The usual causes are a VPN interfering with Roblox's servers, a faulty internet connection, or a half-finished install. Turn the VPN off, confirm your network is online, restart your router, and if the loop continues, delete the app and install a fresh copy — that clears the cache the loop re-reads."
+    },
+    {
+      "question": "Will reinstalling delete my Roblox account or avatar items?",
+      "answer": "No. Your account, avatar, and inventory live on Roblox's servers, not in the Mac app. Deleting and reinstalling the client removes nothing from your account; you just sign in again afterwards."
+    },
+    {
+      "question": "Where does the version number on this page come from?",
+      "answer": "Roblox runs a public version service for each platform. We read the Mac client entry from it directly and date every check, so the number here reflects what Roblox was serving on that day — not a guess from forum posts."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "name": "How to Update Roblox on Mac",
+        "url": "https://site.example/"
+      },
+      {
+        "@type": "Article",
+        "headline": "How to Update Roblox on Mac",
+        "description": "Roblox on Mac updates itself when you launch a game. See today's Mac client build, the quick fix when the update fails, and when it was last checked.",
+        "author": {
+          "@type": "Organization",
+          "name": "How to Update Roblox on Mac"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "How to Update Roblox on Mac"
+        },
+        "url": "https://site.example/"
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Do I have to update Roblox on Mac manually?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. The Mac client checks for a newer build every time you launch a game and installs it before you join. There is no update button inside the app and no separate updater to run. The only manual action is a reinstall when the app itself is broken."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why is Roblox stuck updating or looping on my Mac?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The usual causes are a VPN interfering with Roblox's servers, a faulty internet connection, or a half-finished install. Turn the VPN off, confirm your network is online, restart your router, and if the loop continues, delete the app and install a fresh copy — that clears the cache the loop re-reads."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Will reinstalling delete my Roblox account or avatar items?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Your account, avatar, and inventory live on Roblox's servers, not in the Mac app. Deleting and reinstalling the client removes nothing from your account; you just sign in again afterwards."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Where does the version number on this page come from?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Roblox runs a public version service for each platform. We read the Mac client entry from it directly and date every check, so the number here reflects what Roblox was serving on that day — not a guess from forum posts."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

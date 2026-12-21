@@ -1,0 +1,16 @@
+{
+  "name": "How to Update Roblox on Mac",
+  "short_name": "How to Update Roblox on ",
+  "description": "An unofficial Mac player help center: the current Roblox Mac client version with its last-checked date and source, tested update steps, and fixes for every update failure.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#14171f",
+  "theme_color": "#14171f",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}

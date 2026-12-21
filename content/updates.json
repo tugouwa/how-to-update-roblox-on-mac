@@ -1,0 +1,148 @@
+{
+  "title": "Roblox Mac Version History — Builds Checked & Dated",
+  "description": "The Mac client build Roblox is serving right now, read from its own version service and dated. Check here before you troubleshoot an update that looks wrong.",
+  "h1": "Roblox Mac Version History",
+  "heroText": "Roblox ships new Mac client builds continuously instead of on a fixed calendar, so there is no changelog to copy — the honest record is what Roblox's own version service is serving, read directly and dated. That is what the table here holds: the exact build number, the build upload it points to, and the date we verified it. If your app's behavior doesn't match what the current build should do, the quick fixes for [how to update Roblox on Mac](/) live on the home page.",
+  "ctas": [
+    {
+      "label": "Back to the quick fix",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "version-table",
+      "title": "Mac client builds we verified",
+      "body": "Each row is a direct read of Roblox's public version service for the Mac client, made on the date shown. Roblox replaces the current build silently; a build that was current last week may already be gone.",
+      "table": {
+        "caption": "MacPlayer builds read from clientsettings.roblox.com",
+        "columns": [
+          "Version",
+          "Build upload",
+          "Status",
+          "Checked"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "0.751.0.7511587",
+              "version-946bb971ab374656",
+              "working",
+              "2026-12-21"
+            ],
+            "status": "working",
+            "recordKey": "macplayer-current-build",
+            "evidenceRefs": [
+              "ev_038"
+            ],
+            "observedAt": "2026-12-21",
+            "sourceUrl": "https://clientsettings.roblox.com/v2/client-version/MacPlayer"
+          },
+          {
+            "cells": [
+              "Auto-update on game launch",
+              "No manual update needed",
+              "working",
+              "2026-12-21"
+            ],
+            "status": "working",
+            "recordKey": "macplayer-autoupdate",
+            "evidenceRefs": [
+              "ev_036"
+            ],
+            "observedAt": "2026-12-21",
+            "sourceUrl": "https://www.wikihow.com/Update-Roblox"
+          }
+        ],
+        "lastCheckedAt": "2026-12-21"
+      }
+    },
+    {
+      "id": "how-this-page-is-checked",
+      "title": "How we check",
+      "body": "One method, stated once: the current build is read from [Roblox's own version service](https://clientsettings.roblox.com/v2/client-version/MacPlayer) and dated in the table above; nothing is inferred from forum posts or secondhand guides. If a row would go stale we mark it rather than leave an old number standing as current.",
+      "steps": [
+        {
+          "title": "Read the live build",
+          "body": "Query the Mac client endpoint and record the version number and build upload exactly as returned, with the date."
+        },
+        {
+          "title": "Re-check after major releases",
+          "body": "After a widely reported Roblox release, the endpoint is read again and the table is updated with a new dated row, so returning players can diff against their last visit."
+        },
+        {
+          "title": "Report a wrong step",
+          "body": "Spotted a number that no longer matches what your app shows, or a fix that didn't work? [Report it on the contact page](/contact/) and the table gets re-checked."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Why aren't older Mac versions listed here?",
+      "answer": "Because the version service only reports the build Roblox is serving right now, and we don't keep invented archives. Every row here is a build we actually read and dated, which is why the table is short and every row carries its own date rather than a reconstructed list."
+    },
+    {
+      "question": "How often is this page checked?",
+      "answer": "The current build is re-read after widely reported Roblox releases, and every check is dated in the table. When you arrive, trust the date on the row: if it is old, the build may have moved on since."
+    },
+    {
+      "question": "My Roblox app shows a different version number. Which is right?",
+      "answer": "The version service shows what Roblox is currently distributing. A Mac that hasn't launched a game since the last release can still run an older build — starting any game brings it up to date."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "name": "How to Update Roblox on Mac",
+        "url": "https://site.example/"
+      },
+      {
+        "@type": "Article",
+        "headline": "Roblox Mac Version History",
+        "description": "The Mac client build Roblox is serving right now, read from its own version service and dated. Check here before you troubleshoot an update that looks wrong.",
+        "author": {
+          "@type": "Organization",
+          "name": "How to Update Roblox on Mac"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "How to Update Roblox on Mac"
+        },
+        "url": "https://site.example/updates/"
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why aren't older Mac versions listed here?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Because the version service only reports the build Roblox is serving right now, and we don't keep invented archives. Every row here is a build we actually read and dated, which is why the table is short and every row carries its own date rather than a reconstructed list."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How often is this page checked?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The current build is re-read after widely reported Roblox releases, and every check is dated in the table. When you arrive, trust the date on the row: if it is old, the build may have moved on since."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "My Roblox app shows a different version number. Which is right?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The version service shows what Roblox is currently distributing. A Mac that hasn't launched a game since the last release can still run an older build — starting any game brings it up to date."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

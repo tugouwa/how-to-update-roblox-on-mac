@@ -1,0 +1,76 @@
+{
+  "title": "Contact How to Update Roblox on Mac",
+  "description": "Report an outdated step, a wrong date in the version history, or a privacy question. Tell us what stopped working and we check it.",
+  "h1": "Contact & Report an Outdated Step",
+  "heroText": "This site is an independent guide run by its owner, with no team and no company behind it. The fastest way to reach us is the message form on this page. Tell us what you were trying to do, paste the step that failed, and we re-check it against the [Roblox Mac version history](/updates/).",
+  "ctas": [
+    {
+      "label": "Read the quick fix guide",
+      "href": "/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-to-write-about",
+      "title": "What to write about",
+      "body": "Every message goes to the owner through the form on this page. Three kinds of message are useful right now:",
+      "items": [
+        {
+          "title": "A step that stopped working",
+          "body": "If a step no longer fixes Roblox won't update, name the step and what happened instead. That includes a Roblox permissions fix that no longer matches the screens you see."
+        },
+        {
+          "title": "A wrong or missing fact",
+          "body": "A wrong date, a Roblox client version we list incorrectly, or a missing entry in the version history. Include the version number and the date you saw it."
+        },
+        {
+          "title": "Privacy requests",
+          "body": "A deletion or correction request for a message you already sent. Say what you asked us to remove and when you sent it."
+        }
+      ]
+    },
+    {
+      "id": "what-to-include",
+      "title": "What to include",
+      "body": "The more specific the message, the faster it gets checked:",
+      "items": [
+        {
+          "title": "Your Mac and macOS",
+          "body": "Your Mac model and macOS version. macOS compatibility differs by chip and by year, so this tells us which case you hit."
+        },
+        {
+          "title": "Where you got stuck",
+          "body": "The step number from the guide you were on, and the exact message or screen you saw. A description of the error text works."
+        },
+        {
+          "title": "What you expected",
+          "body": "What the guide said would happen and what happened instead. That is the whole diff we need."
+        }
+      ]
+    },
+    {
+      "id": "what-this-site-cannot-help-with",
+      "title": "What this site cannot help with",
+      "body": "This site documents how to install Roblox on Mac and how to update it. We cannot help with your Roblox account, a ban, in-game purchases, or anything billed by Roblox Corporation. For those, use Roblox's own support pages. We also do not troubleshoot individual games or experiences inside Roblox."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "headline": "Contact & Report an Outdated Step",
+        "author": {
+          "@type": "Organization",
+          "name": "How to Update Roblox on Mac"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "How to Update Roblox on Mac"
+        },
+        "url": "https://site.example/contact/"
+      }
+    ]
+  }
+}
