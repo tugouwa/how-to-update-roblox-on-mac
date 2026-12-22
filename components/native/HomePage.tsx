@@ -30,21 +30,23 @@ export default function HomePage({ route, content, config }: NativeRouteProps) {
       <main id="main">
         <HeroTool title={content.h1} intro={paragraph(content.heroText)}>
           {status?.table ? (
-            <SymptomFinder
-              t={t}
-              caption={status.table.caption}
-              dataset={{
-                columns: status.table.columns,
-                rows: status.table.rows,
-                lastCheckedAt: status.table.lastCheckedAt,
-              }}
-            />
+            <div id="current-version-status">
+              <SymptomFinder
+                t={t}
+                caption={status.table.caption}
+                dataset={{
+                  columns: status.table.columns,
+                  rows: status.table.rows,
+                  lastCheckedAt: status.table.lastCheckedAt,
+                }}
+              />
+            </div>
           ) : null}
         </HeroTool>
 
         {steps ? (
           <Section
-            id="how-updating-works"
+            id={steps.id}
             title={steps.title}
             lead={steps.body}
             aside={
@@ -95,7 +97,7 @@ export default function HomePage({ route, content, config }: NativeRouteProps) {
         ) : null}
 
         {faqLead && content.faq?.length ? (
-          <Section id="questions" title={faqLead.title} lead={faqLead.body}>
+          <Section id={faqLead.id} title={faqLead.title} lead={faqLead.body}>
             <Faq items={content.faq} />
           </Section>
         ) : null}

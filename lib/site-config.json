@@ -76,7 +76,7 @@
       "path": "/install/",
       "contentKey": "install",
       "title": "How to Install Roblox on Mac — Step-by-Step Install Guide",
-      "description": "A tested, four-step install of Roblox on macOS: download the installer from roblox.com, run it, launch the app from Applications, and let the first update run before you play.",
+      "description": "A tested, four-step install of Roblox on macOS: download the installer, run it, launch the app from Applications, and let the first update run before you play.",
       "index": true,
       "canonical": "/install/",
       "navLabel": "Install Guide",

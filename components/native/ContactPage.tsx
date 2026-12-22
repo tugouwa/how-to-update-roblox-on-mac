@@ -45,6 +45,14 @@ export default function ContactPage({ route, content, config }: NativeRouteProps
           <Section key={section.id} id={section.id} title={section.title} lead={section.body} />
         ))}
 
+        {route.lastModified ? (
+          <Section id="contact-updated">
+            <p className="ss-legal-date">
+              {t.legalUpdated} <time dateTime={route.lastModified}>{route.lastModified}</time>
+            </p>
+          </Section>
+        ) : null}
+
         <Closing
           id="write-the-report"
           title={t.contactClosingTitle}
