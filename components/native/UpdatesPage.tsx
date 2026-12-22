@@ -25,7 +25,7 @@ export default function UpdatesPage({ route, content, config }: NativeRouteProps
       <main id="main">
         <HeroTool title={content.h1} intro={paragraph(content.heroText)}>
           {table ? (
-            <div className="ss-tool version-board">
+            <div id="version-table" className="ss-tool version-board">
               <div className="ss-tool-part">
                 <StatusTable caption={table.caption} dataset={{ columns: table.columns, rows: table.rows, lastCheckedAt: table.lastCheckedAt }} />
                 {date && !(table.caption ?? "").includes(date) ? (

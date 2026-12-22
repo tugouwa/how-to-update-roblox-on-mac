@@ -1,6 +1,6 @@
 {
   "title": "How to Install Roblox on Mac — Step-by-Step Install Guide",
-  "description": "A tested, four-step install of Roblox on macOS: download the installer from roblox.com, run it, launch the app from Applications, and let the first update run before you play.",
+  "description": "A tested, four-step install of Roblox on macOS: download the installer, run it, launch the app from Applications, and let the first update run before you play.",
   "h1": "How to Install Roblox on Mac",
   "heroText": "A clean Roblox install on macOS is four steps and about five minutes, and every step below is tested on a Mac and dated. The pattern never changes: you download the installer from [roblox.com](https://www.roblox.com/download), run it once, launch Roblox from Applications, and let the client pull its first update before you join a game. If an install goes sideways afterwards — an update that loops or a download that fails — the matched fix lives on the [quick-fix page](/), and the [version history](/updates/) shows which Mac build Roblox is serving today.",
   "ctas": [
@@ -79,7 +79,7 @@
       {
         "@type": "Article",
         "headline": "How to Install Roblox on Mac",
-        "description": "A tested, four-step install of Roblox on macOS: download the installer from roblox.com, run it, launch the app from Applications, and let the first update run before you play.",
+        "description": "A tested, four-step install of Roblox on macOS: download the installer, run it, launch the app from Applications, and let the first update run before you play.",
         "author": {
           "@type": "Organization",
           "name": "How to Update Roblox on Mac"
