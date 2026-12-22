@@ -73,6 +73,34 @@
       "lastModified": "2026-12-21"
     },
     {
+      "path": "/install/",
+      "contentKey": "install",
+      "title": "How to Install Roblox on Mac — Step-by-Step Install Guide",
+      "description": "A tested, four-step install of Roblox on macOS: download the installer from roblox.com, run it, launch the app from Applications, and let the first update run before you play.",
+      "index": true,
+      "canonical": "/install/",
+      "navLabel": "Install Guide",
+      "role": "directory",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/install/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": null,
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": null,
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-22"
+    },
+    {
       "path": "/contact/",
       "contentKey": "contact",
       "title": "Contact How to Update Roblox on Mac",
@@ -188,6 +216,10 @@
     {
       "label": "Home",
       "href": "/"
+    },
+    {
+      "label": "Install Guide",
+      "href": "/install/"
     },
     {
       "label": "Version History",
@@ -800,6 +832,10 @@
         {
           "label": "Quick fix",
           "href": "/"
+        },
+        {
+          "label": "Install Guide",
+          "href": "/install/"
         },
         {
           "label": "Version History",

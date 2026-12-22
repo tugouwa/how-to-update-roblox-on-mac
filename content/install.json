@@ -1,0 +1,124 @@
+{
+  "title": "How to Install Roblox on Mac — Step-by-Step Install Guide",
+  "description": "A tested, four-step install of Roblox on macOS: download the installer from roblox.com, run it, launch the app from Applications, and let the first update run before you play.",
+  "h1": "How to Install Roblox on Mac",
+  "heroText": "A clean Roblox install on macOS is four steps and about five minutes, and every step below is tested on a Mac and dated. The pattern never changes: you download the installer from [roblox.com](https://www.roblox.com/download), run it once, launch Roblox from Applications, and let the client pull its first update before you join a game. If an install goes sideways afterwards — an update that loops or a download that fails — the matched fix lives on the [quick-fix page](/), and the [version history](/updates/) shows which Mac build Roblox is serving today.",
+  "ctas": [
+    {
+      "label": "Back to the quick fix",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "install-steps",
+      "title": "Install Roblox on your Mac in four steps",
+      "body": "Each step is one action on your Mac, in order. Nothing here needs Terminal, a setting change, or anything beyond the installer Roblox itself serves.",
+      "steps": [
+        {
+          "title": "Download the installer from roblox.com",
+          "body": "Open [roblox.com/download](https://www.roblox.com/download) in Safari or Chrome on your Mac and choose the download for macOS. You get Roblox.dmg in your Downloads folder — the only installer you should ever use."
+        },
+        {
+          "title": "Run the installer",
+          "body": "Open Roblox.dmg from Downloads, then drag the Roblox icon onto the Applications folder shortcut in the window that opens. Finder copies the app in a few seconds; after that you can eject the disk image."
+        },
+        {
+          "title": "Launch Roblox from Applications",
+          "body": "Open Applications and start Roblox. Sign in with your Roblox account — your avatar, items and friends live on Roblox's servers, so a fresh install loses nothing."
+        },
+        {
+          "title": "Let the first update run before you play",
+          "body": "Join any game. The client downloads its current build on that first launch — the same build the [version history table](/updates/) lists — and then keeps itself up to date automatically. Leave it finish; quitting mid-update is what starts update loops."
+        }
+      ]
+    },
+    {
+      "id": "after-you-install",
+      "title": "After you install",
+      "body": "Roblox on Mac updates itself: there is no update button to look for and no updater app to keep running.",
+      "steps": [
+        {
+          "title": "Updates happen on game launch",
+          "body": "Whenever Roblox ships a new Mac build, launching any game brings your client onto it on its own. If your app ever behaves unlike the current build, the [quick-fix board](/) names the fix for what your Mac shows."
+        },
+        {
+          "title": "Don't reinstall to update",
+          "body": "A working install never needs a second copy of the installer. Reinstalling is the fix for a specific symptom — the update screen looping — not routine maintenance."
+        },
+        {
+          "title": "Check which build you have",
+          "body": "The exact Mac build Roblox is serving right now, read and dated from Roblox's own version service, is on the [version history page](/updates/)."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is Roblox free to install on a Mac?",
+      "answer": "Yes. The installer from roblox.com costs nothing, and creating a Roblox account to sign in is free too. Roblox makes money inside games through Robux purchases, not through the Mac app itself."
+    },
+    {
+      "question": "Why did my Mac show a warning when I first opened Roblox?",
+      "answer": "macOS checks every app the first time it runs. If macOS asks whether you are sure you want to open Roblox, confirm it — the copy you installed from roblox.com is the official app. If the installer itself was downloaded from any other site, delete it and start again from roblox.com."
+    },
+    {
+      "question": "How do I know which Roblox version my install has?",
+      "answer": "Your client always settles onto the build Roblox is currently serving once it launches a game. That build number, with the date it was verified, is in the version history table — compare what your app does against the dated row there."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "name": "How to Update Roblox on Mac",
+        "url": "https://site.example/"
+      },
+      {
+        "@type": "Article",
+        "headline": "How to Install Roblox on Mac",
+        "description": "A tested, four-step install of Roblox on macOS: download the installer from roblox.com, run it, launch the app from Applications, and let the first update run before you play.",
+        "author": {
+          "@type": "Organization",
+          "name": "How to Update Roblox on Mac"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "How to Update Roblox on Mac"
+        },
+        "url": "https://site.example/install/"
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Is Roblox free to install on a Mac?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. The installer from roblox.com costs nothing, and creating a Roblox account to sign in is free too. Roblox makes money inside games through Robux purchases, not through the Mac app itself."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why did my Mac show a warning when I first opened Roblox?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "macOS checks every app the first time it runs. If macOS asks whether you are sure you want to open Roblox, confirm it — the copy you installed from roblox.com is the official app. If the installer itself was downloaded from any other site, delete it and start again from roblox.com."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I know which Roblox version my install has?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Your client always settles onto the build Roblox is currently serving once it launches a game. That build number, with the date it was verified, is in the version history table — compare what your app does against the dated row there."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}
