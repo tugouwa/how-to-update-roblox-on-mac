@@ -12,7 +12,7 @@ const en: UiStrings = {
   // Build board (the home tool)
   boardLabel: "Mac client build status board",
   boardHint: "Pick what your Mac shows — the matched fix appears below.",
-  toolHint: "Not sure which fix you need? Use the symptom finder below; today's Mac build is on [/updates/](/updates/) and reinstall steps are on [/install/](/install/).",
+  toolHint: "Not sure which fix you need? Use the symptom finder above; today's Mac build is on [/updates/](/updates/) and reinstall steps are on [/install/](/install/).",
   symptomLabel: "What is happening?",
   symptomLoop: "The update screen loops",
   symptomNoOpen: "The app won't open at all",

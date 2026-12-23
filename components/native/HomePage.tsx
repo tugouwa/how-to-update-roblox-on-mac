@@ -28,7 +28,15 @@ export default function HomePage({ route, content, config }: NativeRouteProps) {
     <>
       <SiteHeader config={config} currentPath={route.path} />
       <main id="main">
-        <HeroTool title={content.h1} intro={paragraph(content.heroText)}>
+        <HeroTool
+          title={content.h1}
+          intro={
+            <>
+              {paragraph(content.heroText)}
+              <p className="ss-hint">{inline(t.toolHint)}</p>
+            </>
+          }
+        >
           {status?.table ? (
             <div id="current-version-status">
               <SymptomFinder

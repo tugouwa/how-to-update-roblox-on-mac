@@ -9,7 +9,6 @@
 
 import { useState } from "react";
 import { capabilityById, capabilityRunners } from "@/lib/capabilities";
-import { inline } from "../Layout";
 import { SiteEvents } from "../SiteEvents";
 import { StatusTable } from "./StatusTable";
 import type { UiStrings } from "@/lib/ui-strings";
@@ -93,7 +92,6 @@ export function SymptomFinder({
       aria-label={t.boardLabel}
     >
       <SiteEvents />
-      <p className="ss-hint board-hint">{inline(t.toolHint)}</p>
       <div className="ss-tool-body" data-split="">
         <div className="ss-tool-part board-answer">
           <StatusTable caption={caption} dataset={dataset} />
