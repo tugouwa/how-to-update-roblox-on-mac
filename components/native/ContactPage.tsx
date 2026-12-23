@@ -30,7 +30,7 @@ export default function ContactPage({ route, content, config }: NativeRouteProps
 
         {cardSections.map((section) => (
           <Section key={section.id} id={section.id} title={section.title} lead={section.body}>
-            <Cards>
+            <Cards className="ss-cards-prose">
               {(section.items ?? []).map((item) => (
                 <article className="ss-card" key={item.title}>
                   <h3>{item.title}</h3>

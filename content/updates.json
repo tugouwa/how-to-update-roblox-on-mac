@@ -2,7 +2,7 @@
   "title": "Roblox Mac Version History — Builds Checked & Dated",
   "description": "The Mac client build Roblox is serving right now, read from its own version service and dated. Check here before you troubleshoot an update that looks wrong.",
   "h1": "Roblox Mac Version History",
-  "heroText": "Roblox ships new Mac client builds continuously instead of on a fixed calendar, so there is no changelog to copy — the honest record is what Roblox's own version service is serving, read directly and dated. That is what the table here holds: the exact build number, the build upload it points to, and the date we verified it. If your app's behavior doesn't match what the current build should do, the quick fixes for [how to update Roblox on Mac](/) live on the home page.",
+  "heroText": "Roblox ships new Mac client builds continuously instead of on a fixed calendar, so there is no changelog to copy — the honest record is what Roblox's own version service is serving, read directly and dated. That is what the table here holds: the exact build number, the build upload it points to, and the date we verified it. Treat this page as the running Roblox Mac version history: each row is one dated reading, so you can tell a brand-new client from a build Roblox has already replaced. If your app's behavior doesn't match what the current build should do, the quick fixes for [how to update Roblox on Mac](/) live on the home page.",
   "ctas": [
     {
       "label": "Back to the quick fix",

@@ -43,6 +43,13 @@
   --pad-panel: clamp(1.25rem, 1.05rem + 0.6vw, 1.75rem);
   --pad-card: 1.25rem 1.375rem;
   --motion-ease: cubic-bezier(0.3, 0, 0.2, 1);
+  /* Reading measures. The kit's 80ch runs at about 96 real characters a line in
+     Instrument Sans (one ch ≈ 12px there) and its 880px lead cap at about 100 —
+     both past the 45–75 character comfort band, so both come down to real
+     character counts: 46ch ≈ 545px ≈ 65 characters, 34rem ≈ 544px ≈ 69 in the
+     18px lead (the site's own measure, applied through the kit's variables). */
+  --ss-measure: 46ch;
+  --ss-lead: 34rem;
 }
 
 html { color-scheme: dark; }
@@ -66,6 +73,17 @@ h1, h2, h3, h4 {
 }
 
 p, li, figcaption, dd, summary { text-wrap: pretty; }
+
+/* Leads wrap as titles do, not as prose: a lead that fills its measure keeps a
+   full last line instead of a orphan under 25% of the widest line. */
+.ss-lead, .ss-hero-lead { text-wrap: balance; }
+
+/* The home board is the page's subject: on a desktop it holds its share of the
+   first screen directly under the headline, the same first-screen room the kit
+   gives an upload frame (content centres, never a tall empty box). */
+@media (min-width: 48rem) {
+  .ss-hero-tool .ss-tool.board { min-block-size: min(24rem, 100svh - var(--ss-first-screen-top, 11rem)); }
+}
 
 a {
   color: var(--secondary);
@@ -363,6 +381,13 @@ table.ss-table { inline-size: 100%; border-collapse: collapse; font-variant-nume
 .ss-cards > * { background: var(--surface); border-radius: var(--radius); padding: var(--pad-card); }
 .ss-card h3 { margin: 0 0 8px; font-size: 1.0625rem; }
 .ss-card p { margin: 0; color: var(--text); }
+
+/* Card sets that hold reading prose (full paragraphs, not a label and a number):
+   three columns leave a paragraph about 31 characters a line, under the 45-75
+   reading floor, so prose sets read in two columns and their odd last card
+   keeps its own column instead of spanning the whole row. */
+.ss-cards.ss-cards-prose { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.ss-cards.ss-cards-prose[data-odd] > :last-child { grid-column: auto; }
 
 .ss-split-media { display: grid; gap: 20px; grid-template-columns: 1fr; align-items: start; }
 @container ss-line (width >= 46rem) {
