@@ -439,6 +439,14 @@ figure { margin: 0; }
 /* ---- Hero and section type --------------------------------------------------------------- */
 
 .ss-hero-head h1 { font-size: clamp(1.75rem, 1.3rem + 1.8vw, 2.75rem); line-height: 1.1; }
+
+/* The page title scales with the display step, not the body copy, so the
+   hierarchy reads at a glance; below 641px the hero keeps the smaller size so
+   the tool stays in the first viewport on a phone. */
+@media (min-width: 641px) {
+  :root { --text-display: var(--step-5); }
+  .ss-hero-head h1 { font-size: var(--text-display); line-height: 1.06; }
+}
 .ss-hero-intro { color: var(--text-muted); max-inline-size: 75ch; }
 
 ul.ss-points > li::before { color: var(--secondary); }
