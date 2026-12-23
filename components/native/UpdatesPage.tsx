@@ -14,7 +14,7 @@ export default function UpdatesPage({ route, content, config }: NativeRouteProps
   const t = uiStringsFor(config.language);
   const sections = content.sections ?? [];
   const tableSection = sections.find((section) => section.table);
-  const stepsSection = sections.find((section) => section.steps?.length);
+  const contentSections = sections.filter((section) => !section.table);
   const table = tableSection?.table;
   const date = table?.lastCheckedAt;
   const closingCta = content.ctas[0];
@@ -45,14 +45,16 @@ export default function UpdatesPage({ route, content, config }: NativeRouteProps
           ) : null}
         </HeroTool>
 
-        {stepsSection ? (
-          <Section id={stepsSection.id} title={stepsSection.title} lead={stepsSection.body}>
-            <Points
-              ordered
-              items={(stepsSection.steps ?? []).map((step) => ({ title: step.title, text: step.body }))}
-            />
+        {contentSections.map((section) => (
+          <Section key={section.id} id={section.id} title={section.title} lead={section.body}>
+            {section.steps?.length ? (
+              <Points
+                ordered
+                items={section.steps.map((step) => ({ title: step.title, text: step.body }))}
+              />
+            ) : null}
           </Section>
-        ) : null}
+        ))}
 
         {content.faq?.length ? (
           <Section id="version-questions" title={t.faqSectionTitle}>

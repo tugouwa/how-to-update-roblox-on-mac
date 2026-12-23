@@ -76,6 +76,29 @@
           "body": "Spotted a number that no longer matches what your app shows, or a fix that didn't work? [Report it on the contact page](/contact/) and the table gets re-checked."
         }
       ]
+    },
+    {
+      "id": "how-to-uninstall-roblox-on-mac",
+      "title": "How to Uninstall Roblox on Mac",
+      "body": "Uninstalling Roblox on a Mac is three Finder moves: quit the app, drag it to the Trash, then delete the two folders it leaves behind. If you are uninstalling to fix a broken install, finish with a fresh install rather than troubleshooting the old one.",
+      "steps": [
+        {
+          "title": "Quit Roblox completely",
+          "body": "Close any open Roblox window, then press Cmd+Q so the app is fully quit before you delete anything. Removing a running app can leave the deletion half done."
+        },
+        {
+          "title": "Drag the app to the Trash",
+          "body": "Open Applications in Finder, drag the Roblox app to the Trash (or right-click it and choose Move to Trash), then empty the Trash. That removes the app itself."
+        },
+        {
+          "title": "Remove the leftover files",
+          "body": "The app leaves two folders behind. In Finder press Cmd+Shift+G, go to ~/Library/Application Support/Roblox and move it to the Trash, then do the same for ~/Library/Caches/com.Roblox.Roblox."
+        },
+        {
+          "title": "Reinstall if you need Roblox back",
+          "body": "Uninstalling removes a broken install without fixing it. Put Roblox back with the tested four-step [how to install Roblox on Mac](/install/) guide."
+        }
+      ]
     }
   ],
   "faq": [
@@ -90,6 +113,14 @@
     {
       "question": "My Roblox app shows a different version number. Which is right?",
       "answer": "The version service shows what Roblox is currently distributing. A Mac that hasn't launched a game since the last release can still run an older build — starting any game brings it up to date."
+    },
+    {
+      "question": "How do I fully uninstall Roblox on Mac?",
+      "answer": "Quit the app with Cmd+Q, drag the Roblox app from Applications to the Trash and empty it, then delete the leftovers it leaves behind: ~/Library/Application Support/Roblox and ~/Library/Caches/com.Roblox.Roblox. Each step is written out in the uninstall section above."
+    },
+    {
+      "question": "Will uninstalling Roblox delete my account or progress?",
+      "answer": "No. Your account, avatar and game progress live on Roblox's servers, not in the folders the Mac app keeps, so deleting the app and its local files touches neither. Log back in after you reinstall and everything is where you left it."
     }
   ],
   "schema": {
@@ -139,6 +170,22 @@
             "acceptedAnswer": {
               "@type": "Answer",
               "text": "The version service shows what Roblox is currently distributing. A Mac that hasn't launched a game since the last release can still run an older build — starting any game brings it up to date."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I fully uninstall Roblox on Mac?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Quit the app with Cmd+Q, drag the Roblox app from Applications to the Trash and empty it, then delete the leftovers it leaves behind: ~/Library/Application Support/Roblox and ~/Library/Caches/com.Roblox.Roblox."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Will uninstalling Roblox delete my account or progress?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Your account, avatar and game progress live on Roblox's servers, not in the folders the Mac app keeps, so deleting the app and its local files touches neither. Log back in after you reinstall and everything is where you left it."
             }
           }
         ]
