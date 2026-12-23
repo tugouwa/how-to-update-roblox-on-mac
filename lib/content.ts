@@ -58,6 +58,8 @@ export type PageSection = {
   id: string;
   title: string;
   body: string;
+  /** Titled points under the section (Points rows): a shape of its own, so a page can carry several such sections without the `items` finder mixing them up. */
+  points?: { title: string; body: string }[];
   items?: { title: string; body: string }[];
   image?: PageImage;
   video?: PageVideo;

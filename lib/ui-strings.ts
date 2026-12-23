@@ -12,6 +12,7 @@ const en: UiStrings = {
   // Build board (the home tool)
   boardLabel: "Mac client build status board",
   boardHint: "Pick what your Mac shows — the matched fix appears below.",
+  toolHint: "Not sure which fix you need? Use the symptom finder below; today's Mac build is on [/updates/](/updates/) and reinstall steps are on [/install/](/install/).",
   symptomLabel: "What is happening?",
   symptomLoop: "The update screen loops",
   symptomNoOpen: "The app won't open at all",
@@ -35,7 +36,7 @@ const en: UiStrings = {
 
   // Closing bands
   closingTitle: "Pick your symptom and get back past the update",
-  closingLine: "The board re-checks the build table every time we publish, and every check is dated — pick what your Mac shows and the matched fix appears under it.",
+  closingLine: "The board re-checks the build table every time we publish, and every check is dated.",
   faqSectionTitle: "Questions about the history",
   updatesClosingTitle: "Fix the update from the quick-fix page",
   installFaqTitle: "Questions about installing",

@@ -96,6 +96,17 @@ export default function HomePage({ route, content, config }: NativeRouteProps) {
           </Section>
         ) : null}
 
+        {/* Growth-record sections (points shape) render in their written order, between the fixes and the FAQ. */}
+        {sections
+          .filter((section) => section.points?.length)
+          .map((section) => (
+            <Section key={section.id} id={section.id} title={section.title} lead={section.body}>
+              <Points
+                items={(section.points ?? []).map((point) => ({ title: point.title, text: point.body }))}
+              />
+            </Section>
+          ))}
+
         {faqLead && content.faq?.length ? (
           <Section id={faqLead.id} title={faqLead.title} lead={faqLead.body}>
             <Faq items={content.faq} />
