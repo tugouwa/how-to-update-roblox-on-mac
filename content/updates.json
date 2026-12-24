@@ -14,7 +14,7 @@
     {
       "id": "version-table",
       "title": "Mac client builds we verified",
-      "body": "Each row is a direct read of Roblox's public version service for the Mac client, made on the date shown. Roblox replaces the current build silently; a build that was current last week may already be gone.",
+      "body": "Each row is a direct read of Roblox's public version service for the Mac client, made on the date shown. Roblox replaces the current build silently; a build that was current last week may already be gone. What the current build changed is written up in the [Roblox Mac update notes](/update-notes/).",
       "table": {
         "caption": "MacPlayer builds read from clientsettings.roblox.com",
         "columns": [

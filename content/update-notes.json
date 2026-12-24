@@ -1,0 +1,140 @@
+{
+  "title": "Roblox Mac Update Notes — Current Build & How It Works",
+  "description": "Roblox ships Mac client builds continuously, not on a fixed calendar. See the current MacPlayer build, checked 2026-12-21, and how to read build changes.",
+  "h1": "Roblox Mac Update Notes: The Current Build and How Mac Updates Actually Work",
+  "heroText": "Roblox does not publish update notes for the Mac client, and it doesn't follow a release calendar either: new MacPlayer builds are pushed continuously, whenever the pipeline is ready. There is no changelog page to read. The build number Roblox is serving right now *is* the update record — so on this page we do two things instead. First, we show you the current MacPlayer build, read from Roblox's own version service and dated. Second, we teach you how the Mac auto-update actually behaves and how to read the dated build rows on [/updates/](/updates/) yourself, so a new build is something you can verify, not something you have to guess at. If your app is stuck rather than just behind, the fixes live on [how to update Roblox on Mac](/).",
+  "ctas": [
+    {
+      "label": "Fix an update that's stuck",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "See the build table",
+      "href": "/updates/"
+    }
+  ],
+  "sections": [
+    {
+      "id": "current-build",
+      "title": "The current Mac build",
+      "body": "This is the fact card: the build Roblox's version service was serving for the Mac client at the moment we checked, recorded exactly as returned. When Roblox pushes a new build, this number changes — which is why every reading carries its own date.",
+      "items": [
+        {
+          "title": "Version",
+          "body": "0.751.0.7511587 — the MacPlayer client build Roblox is currently distributing."
+        },
+        {
+          "title": "Build upload",
+          "body": "version-946bb971ab374656 — the specific upload the version service points the Mac client at."
+        },
+        {
+          "title": "Status",
+          "body": "Working: this build launches and plays on macOS."
+        },
+        {
+          "title": "Last checked",
+          "body": "2026-12-21, read directly from Roblox's public version service. Trust the date, not the number: if you're reading this well after that date, a newer build is probably being served, and the rows on [/updates/](/updates/) are where the newer readings land."
+        }
+      ]
+    },
+    {
+      "id": "how-mac-auto-update-works",
+      "title": "How auto-update works on a Mac",
+      "body": "The single most useful thing to understand about Roblox on macOS: there is no update button, no \"check for updates\" menu item, and no manual step you can get wrong — because the update happens as a side effect of playing.",
+      "items": [
+        {
+          "title": "Launching a game triggers the check",
+          "body": "When you join an experience, the client asks Roblox's servers which build is current. If the answer is newer than the one on your Mac, the client fetches that build and relaunches into it before you reach the game. You'll see the Roblox splash window while this happens."
+        },
+        {
+          "title": "No manual update step exists",
+          "body": "This is why guides telling you to \"update Roblox manually\" on a Mac don't describe anything real. The only lever you control is launching: an app that never launches a game stays on its old build indefinitely, and a Mac that launches one is current within seconds."
+        },
+        {
+          "title": "The app itself is replaced, not patched in place",
+          "body": "The new build arrives as a whole new client download. That's why a failed update usually shows up as the splash window looping or vanishing — the replacement half-happened — and why the fix guides on the home page talk about clearing what's already there rather than \"resuming\" an update."
+        }
+      ]
+    },
+    {
+      "id": "check-your-build",
+      "title": "Check which build your Mac is running",
+      "body": "Two readings, one comparison. Read the version your app carries locally, read what Roblox is serving now, and put them side by side. Here is the full procedure with a worked example.",
+      "items": [
+        {
+          "title": "Step 1: Quit Roblox first",
+          "body": "Press Cmd+Q with the Roblox app focused. The version you read from a running app can be the one it launched under rather than the one sitting in your Applications folder — quit so there's no ambiguity about what you're reading."
+        },
+        {
+          "title": "Step 2: Read your app's version in Finder",
+          "body": "Open Applications in Finder, select the Roblox app, and press Cmd+I for Get Info. The Version line in the panel shows the build number your copy carries. That local read is the input; write it down."
+        },
+        {
+          "title": "Step 3: Read what Roblox is serving now",
+          "body": "The current served build is what our fact card above held on the last check date, and every fresh reading is a dated row on [/updates/](/updates/). Take the newest row's version — that's the other side of the comparison."
+        },
+        {
+          "title": "Worked example",
+          "body": "Input: Get Info on your Roblox app reads 0.751.0.7510314. Checked output: the newest row on /updates/ was 0.751.0.7511587, checked 2026-12-21. Your build is lower in the last segment, so your copy is older than what Roblox is serving — which is expected and harmless if you haven't launched a game since the newer build shipped. Launch any experience and the client brings itself up to that number."
+        },
+        {
+          "title": "Likely mistake: treating a mismatch as a fault",
+          "body": "A lower version on your side is the normal state between releases, not a broken update. The fault signs are different: the splash window looping, an error at launch, or the app failing to reach a game *after* the update ran. If you see those, skip the comparison and go to the symptom-based fixes on [the home guide](/)."
+        }
+      ]
+    },
+    {
+      "id": "read-the-rows",
+      "title": "How to read the build table",
+      "body": "The full dated table of readings lives on [/updates/](/updates/) and we won't repeat it here — this section teaches you to read it, so each row means the same thing to you that it means to us.",
+      "items": [
+        {
+          "title": "Each row is one dated reading, not one release",
+          "body": "A row records: the version number served, the build upload it pointed at, whether it worked, and the date we read it. Because Roblox replaces builds silently, a row that was the newest last week may already be history — the date column, not the position in the table, tells you how current a reading is."
+        },
+        {
+          "title": "What you can and can't diff from it",
+          "body": "What changed vs. not: the rows tell you when the served build moved and what it moved to — enough to answer \"has Roblox shipped something since my app last updated?\" They don't carry feature notes, because Roblox publishes none for the Mac client. Any site showing you Mac \"patch notes\" is reconstructing them; we don't."
+        },
+        {
+          "title": "Use it as a paste-able answer",
+          "body": "When a friend's game won't join yours, or a community thread asks what build people are on, the newest row is a complete answer: version, status, and the date it was verified. That's the row to copy."
+        }
+      ]
+    },
+    {
+      "id": "if-it-doesnt-match",
+      "title": "If your app won't come up to the current build",
+      "body": "The comparison in the last section ends one of two ways, and both have a next page.",
+      "items": [
+        {
+          "title": "Your app is behind and launches fine",
+          "body": "Nothing to fix. Launch a game; the client checks against Roblox's servers and replaces itself with the served build at launch. Re-read Get Info afterwards and the numbers should match."
+        },
+        {
+          "title": "The update runs but something breaks",
+          "body": "A splash window that loops, a launch error, or a client that updates and then can't enter a game is an update failure, not a version lag — and those fixes are what [the main guide](/) exists for, sorted by symptom rather than by version."
+        },
+        {
+          "title": "Fixes don't hold",
+          "body": "If the app keeps failing after the standard fixes, a damaged install is the usual suspect. The clean path is uninstall, then the tested four-step [how to install Roblox on Mac](/install/) guide — your account and progress live on Roblox's servers and are untouched by any of it."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Why does the version number have four parts, like 0.751.0.7511587?",
+      "answer": "The final segment is the per-build number — it's the part that increments when Roblox ships a new Mac build, and it's the segment worth comparing first when you line your app up against a dated row. The leading parts identify the release line and change far less often, so two builds that differ only in the last segment are a routine, incremental push."
+    },
+    {
+      "question": "Can I install an older Mac build to roll back an update?",
+      "answer": "Not in any supported way. The version service only hands out the build Roblox is currently serving, so there is no official source for a previous Mac build, and downloads from unofficial mirrors are an account-safety risk we won't recommend. Your practical options are fixing the current build (home page) or a clean reinstall (/install/)."
+    },
+    {
+      "question": "Does the Mac client update while Roblox is closed?",
+      "answer": "No — the check happens against Roblox's servers when you launch a game, not in the background while the app sits idle or quit. This is why an app that hasn't been opened since the last push can honestly show an older number in Get Info without anything being wrong."
+    }
+  ]
+}
