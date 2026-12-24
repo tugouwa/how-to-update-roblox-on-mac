@@ -43,6 +43,13 @@ const en: UiStrings = {
   installClosingTitle: "Installed — keep it updated",
   installClosingLine: "A clean install keeps itself current. If the update screen ever loops or a download fails, the quick-fix page names what your Mac shows and hands over the matched fix.",
   updatesClosingLine: "The home page carries the same build table with the symptom finder beside it: pick what your Mac shows and the matched fix appears under the table.",
+  updateNotesFaqTitle: "Questions about Mac updates",
+  updateNotesClosingTitle: "From the notes to a fix",
+  updateNotesClosingLine: "If reading the build table shows your Mac is stuck rather than just behind, the quick-fix page names what your screen shows and hands over the matched fix.",
+  updatesRelatedNote: "Roblox ships Mac builds continuously and publishes no changelog.",
+  updatesRelatedLinkLabel: "Read the update notes: what changed in the current Mac build, and how Mac updates actually work.",
+  installRelatedNote: "Installed is not the end of it: Roblox keeps pushing new Mac builds without telling you what changed.",
+  installRelatedLinkLabel: "Read the update notes for the current build.",
   legalUpdated: "Last updated",
   imageCredit: "Photo: Pexels",
 

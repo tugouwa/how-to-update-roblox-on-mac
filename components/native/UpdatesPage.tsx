@@ -59,6 +59,9 @@ export default function UpdatesPage({ route, content, config }: NativeRouteProps
         {content.faq?.length ? (
           <Section id="version-questions" title={t.faqSectionTitle}>
             <Faq items={content.faq} />
+            <p>
+              {t.updatesRelatedNote} <a href="/update-notes/">{t.updatesRelatedLinkLabel}</a>
+            </p>
           </Section>
         ) : null}
 

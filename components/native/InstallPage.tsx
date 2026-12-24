@@ -47,6 +47,9 @@ export default function InstallPage({ route, content, config }: NativeRouteProps
         {content.faq?.length ? (
           <Section id="install-questions" title={t.installFaqTitle}>
             <Faq items={content.faq} />
+            <p>
+              {t.installRelatedNote} <a href="/update-notes/">{t.installRelatedLinkLabel}</a>
+            </p>
           </Section>
         ) : null}
 

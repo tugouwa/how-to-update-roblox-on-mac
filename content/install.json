@@ -37,7 +37,7 @@
     {
       "id": "after-you-install",
       "title": "After you install",
-      "body": "Roblox on Mac updates itself: there is no update button to look for and no updater app to keep running.",
+      "body": "Roblox on Mac updates itself: there is no update button to look for and no updater app to keep running. Curious what each new build changes? The [Roblox Mac update notes](/update-notes/) follow the current MacPlayer build, with the date it was verified.",
       "steps": [
         {
           "title": "Updates happen on game launch",
