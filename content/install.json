@@ -52,6 +52,44 @@
           "body": "The exact Mac build Roblox is serving right now, read and dated from Roblox's own version service, is on the [version history page](/updates/)."
         }
       ]
+    },
+    {
+      "id": "clean-reinstall",
+      "title": "A clean reinstall, step by step",
+      "body": "When the update loop or an Update Failed message keeps coming back on the [quick-fix board](/), a clean install answers it at once. The half-written download lives inside the app bundle, so removing the bundle removes it. Nothing is lost: your account, avatar, items and friends live on Roblox's servers.",
+      "steps": [
+        {
+          "title": "Quit, then delete the app",
+          "body": "Quit Roblox and drag the app from Applications to Trash. The copy you delete is only the client; your Roblox data is not stored in it."
+        },
+        {
+          "title": "Empty the Trash",
+          "body": "Empty it before you install again, so the loop cannot restore the half-written files the broken client was holding."
+        },
+        {
+          "title": "Download a fresh installer from the Roblox website",
+          "body": "Get Roblox.dmg from [roblox.com/download](https://www.roblox.com/download) again rather than reusing an old copy — an installer that has sat in Downloads for months may itself be a build the client has moved past."
+        },
+        {
+          "title": "Install, sign in, and confirm the build",
+          "body": "Drag the app to Applications, sign in, and let the first update run. The client settles onto the build the [version history](/updates/) page lists as current; the loop is gone."
+        }
+      ]
+    },
+    {
+      "id": "older-macos",
+      "title": "What an older macOS can still run",
+      "body": "Roblox raises its macOS requirement as new client builds ship, and on a Mac below the minimum the updater can loop or fail because the newest build will not run there. Before fighting the updater, work out which case your Mac is in.",
+      "steps": [
+        {
+          "title": "Update macOS where you can",
+          "body": "On a Mac that accepts a newer macOS, updating the system first and then letting Roblox update ends the loop in one pass."
+        },
+        {
+          "title": "On a Mac that cannot update, the app stops receiving builds",
+          "body": "If the hardware cannot take a newer macOS, the last compatible Roblox build keeps working until Roblox retires it; plan for a newer Mac or another device to play on rather than fighting the updater."
+        }
+      ]
     }
   ],
   "faq": [
