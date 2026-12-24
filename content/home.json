@@ -2,7 +2,7 @@
   "title": "How to Update Roblox on Mac — Current Version & Quick Fix",
   "description": "Roblox on Mac updates itself when you launch a game. See today's Mac client build, the quick fix when the update fails, and when it was last checked.",
   "h1": "How to Update Roblox on Mac",
-  "heroText": "Roblox on Mac updates automatically the moment you start a game — there is no separate update button to hunt for. So the real question is simpler: is the build on your Mac the one Roblox is serving today, and if the update fails or loops, how do you get past it? Whether your app is brand-new or has sat unopened for months, how to update Roblox on Mac is the same move either way: launch it and let the updater fetch the current build. The table below shows the exact client build Roblox's version service was handing out when we last checked, and the steps and fixes under it are written for the Mac only. This is an independent player guide, not affiliated with Roblox Corporation. Every release we verify is dated on [Roblox Mac version history](/updates/).",
+  "heroText": "Roblox on Mac updates automatically the moment you start a game — there is no separate update button to hunt for. The real question is whether the build on your Mac is the one Roblox is serving today, and how to get past it when the update fails or loops. This page shows the exact Mac client build Roblox's version service was serving when we last checked, plus the fixes written for the Mac only. This is an independent player guide, not affiliated with Roblox Corporation; every dated check lives on [Roblox Mac version history](/updates/).",
   "ctas": [
     {
       "label": "Check today's Mac build",
@@ -73,34 +73,30 @@
         },
         {
           "title": "Reinstall when nothing opens",
-          "body": "If the app is gone, broken, or frozen before the update screen, [reinstall Roblox on Mac](/updates/): drag the app from Applications to Trash, download the installer again from the Roblox website, and sign in. A reinstall also clears the local cache the old build left behind, which is what a corrupted [Roblox cache](/updates/) needs."
+          "body": "If the app is gone, broken, or frozen before the update screen, [reinstall Roblox on Mac](/install/) — the guide walks through each step, and a fresh copy also clears the corrupted cache the old build left behind."
         }
       ]
     },
     {
       "id": "when-update-fails",
       "title": "When the update fails",
-      "body": "Most Roblox update failed cases on a Mac come down to the connection, not the app. Work down this list; each fix takes a minute. One check first: the [version history](/updates/) lists the Mac build Roblox serves today — if your app opens and plays, it is already that build, and there is nothing to fix. For a loop that keeps coming back, the [install guide](/install/) carries the full clean-reinstall walkthrough and what an older macOS can still run.",
+      "body": "Most Roblox update failed cases on a Mac come down to the connection, not the app — work down this list; each fix takes a minute. One check first: the [version history](/updates/) lists the Mac build Roblox serves today, and if your app opens and plays, it is already that build. For a loop that keeps coming back, the [install guide](/install/) carries the full clean-reinstall walkthrough.",
       "items": [
         {
           "title": "Turn off your VPN",
-          "body": "A VPN interferes with the connection to Roblox's servers. Switch it off and try the update again before anything else. The same three fixes are the standard advice in [wikiHow's update guide](https://www.wikihow.com/Update-Roblox), read 2026-12-21."
+          "body": "A VPN interferes with the connection to Roblox's servers. Switch it off and try the update again before anything else."
         },
         {
-          "title": "Check your internet connection",
-          "body": "Ethernet or Wi-Fi, confirm the network is actually online. A faulty connection blocks the update even when the app looks fine — and on a slow line a large client build can crawl for five quiet minutes before it finishes, so give it that before calling the bar stuck."
-        },
-        {
-          "title": "Restart your router",
-          "body": "If the app is stuck updating and the first two fixes did nothing, unplug the modem and router, wait at least two minutes, and plug them back in."
+          "title": "Check your connection",
+          "body": "Ethernet or Wi-Fi, confirm the network is actually online — a faulty connection blocks the update even when the app looks fine. Still stuck after the VPN is off? Unplug the modem and router, wait at least two minutes, and plug them back in."
         },
         {
           "title": "Break an update loop with a reinstall",
-          "body": "If Roblox is stuck updating in a loop — update screen, restart, update screen again — quit the app, delete it from Applications, empty the Trash, and install a fresh copy downloaded from the Roblox website. This clears the cached files the loop keeps re-reading; the [install guide](/install/) walks through each step."
+          "body": "Stuck in a loop — update screen, restart, update screen again? A fresh install clears the cached files the loop keeps re-reading; the [install guide](/install/) walks through each step."
         },
         {
           "title": "Let the antivirus through",
-          "body": "If you run antivirus software, add Roblox to its exclusions or quit it while the update downloads — a held file makes the client time out and report Update Failed."
+          "body": "If you run antivirus software, add Roblox to its exclusions or quit it while the update downloads — a held file makes the client time out."
         }
       ],
       "image": {
