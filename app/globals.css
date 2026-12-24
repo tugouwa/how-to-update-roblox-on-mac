@@ -390,7 +390,7 @@ table.ss-table { inline-size: 100%; border-collapse: collapse; font-variant-nume
 .ss-cards.ss-cards-prose[data-odd] > :last-child { grid-column: auto; }
 
 .ss-split-media { display: grid; gap: 20px; grid-template-columns: 1fr; align-items: start; }
-@container ss-line (width >= 46rem) {
+@media (min-width: 46rem) {
   .ss-split-media { grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); }
 }
 
