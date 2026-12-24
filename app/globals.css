@@ -484,3 +484,13 @@ ol.ss-points > li::before { color: var(--text-muted); background: var(--surface-
     transition-duration: 0.01ms !important;
   }
 }
+
+/* Install page: the code-drawn anchors beside the after-install and reinstall notes. */
+.install-figure { margin: 0; padding: 16px 18px 14px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); }
+.install-loop { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+.install-loop-step { display: flex; align-items: center; gap: 10px; padding: 9px 12px; background: var(--surface-alt); border: 1px solid var(--line); border-radius: var(--radius-control); font-size: 0.92rem; min-inline-size: 0; }
+.install-loop-step[data-loop] { border-color: var(--accent-line); }
+.install-loop-index { display: inline-grid; place-items: center; flex: none; inline-size: 1.5rem; block-size: 1.5rem; border-radius: 999px; background: var(--accent-soft); color: var(--accent); font-weight: 600; font-size: 0.85rem; }
+.install-loop-note { margin: 12px 0 0; padding: 0; display: flex; align-items: center; gap: 8px; color: var(--accent); font-size: 0.9rem; font-weight: 600; }
+.install-loop-note::before { content: "\21BA"; font-size: 1.15rem; }
+.install-figure-caption { margin: 12px 0 0; padding-top: 10px; border-top: 1px solid var(--line); color: var(--text-muted); font-size: 0.9rem; }
