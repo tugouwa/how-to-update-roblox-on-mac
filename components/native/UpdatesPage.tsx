@@ -23,7 +23,19 @@ export default function UpdatesPage({ route, content, config }: NativeRouteProps
     <>
       <SiteHeader config={config} currentPath={route.path} />
       <main id="main">
-        <HeroTool title={content.h1} intro={paragraph(content.heroText)}>
+        <HeroTool
+          title={content.h1}
+          intro={
+            <>
+              {paragraph(content.heroText)}
+              {content.heroList?.length ? (
+                <Points
+                  items={content.heroList.map((item) => ({ text: item.text }))}
+                />
+              ) : null}
+            </>
+          }
+        >
           {table ? (
             <div id="version-table" className="ss-tool version-board">
               <div className="ss-tool-part">
@@ -60,7 +72,7 @@ export default function UpdatesPage({ route, content, config }: NativeRouteProps
           <Section id="version-questions" title={t.faqSectionTitle}>
             <Faq items={content.faq} />
             <p>
-              {t.updatesRelatedNote} <a href="/update-notes/">{t.updatesRelatedLinkLabel}</a>
+              <a href="/update-notes/">{t.updatesRelatedLinkLabel}</a>
             </p>
           </Section>
         ) : null}
