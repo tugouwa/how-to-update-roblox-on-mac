@@ -72,7 +72,7 @@
         },
         {
           "title": "Install, sign in, and confirm the build",
-          "body": "Drag the app to Applications, sign in, and let the first update run. The client settles onto the build the [version history](/updates/) page lists as current; the loop is gone."
+          "body": "Drag the app to Applications, sign in, and let the first update run. The loop is gone."
         }
       ]
     },
