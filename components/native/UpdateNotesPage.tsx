@@ -24,10 +24,22 @@ export default function UpdateNotesPage({ route, content, config }: NativeRouteP
       <main id="main">
         <HeroTool
           title={content.h1}
-          intro={paragraph(content.heroText)}
+          intro={
+            <>
+              {paragraph(content.heroText)}
+              {content.heroList?.length ? (
+                <Points
+                  ordered
+                  items={content.heroList.map((item) => ({ text: item.text }))}
+                />
+              ) : null}
+              {content.heroNote ? paragraph(content.heroNote) : null}
+            </>
+          }
         >
           {factSection ? (
-            <div id="current-build" className="ss-tool update-notes-board">
+            <div className="ss-tool update-notes-board">
+              <h2 id="current-build">{factSection.title}</h2>
               <div className="ss-tool-part">
                 <Cards>
                   {(factSection.items ?? []).map((item) => (

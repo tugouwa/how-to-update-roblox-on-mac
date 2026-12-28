@@ -80,8 +80,16 @@ export default function HomePage({ route, content, config }: NativeRouteProps) {
 
         {fixes ? (
           <Section id="when-update-fails" title={fixes.title} lead={fixes.body}>
+            {fixes.checkFirst || fixes.loopNote ? (
+              <Points
+                items={[
+                  fixes.checkFirst ? { title: "One check first", text: fixes.checkFirst } : null,
+                  fixes.loopNote ? { title: "Still looping?", text: fixes.loopNote } : null,
+                ].filter((point): point is { title: string; text: string } => point !== null)}
+              />
+            ) : null}
             <div className="ss-split-media">
-              <Cards>
+              <Cards className="ss-cards-prose">
                 {(fixes.items ?? []).map((item) => (
                   <article className="ss-card" key={item.title}>
                     <h3>{item.title}</h3>

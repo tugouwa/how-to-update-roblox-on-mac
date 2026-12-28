@@ -65,6 +65,9 @@ export type PageSection = {
   video?: PageVideo;
   table?: PageTable;
   steps?: { title: string; body: string; image?: PageImage }[];
+  /** Two-row points block (home "when-update-fails"): the one check to run first, and what a restart loop means. */
+  checkFirst?: string;
+  loopNote?: string;
 };
 
 export type PageContent = {
@@ -73,6 +76,10 @@ export type PageContent = {
   eyebrow?: string;
   h1: string;
   heroText: string;
+  /** Ordered points in the hero (update-notes: how the record is read). */
+  heroList?: { text: string }[];
+  /** A short note after the hero list (update-notes). */
+  heroNote?: string;
   ctas: PageCta[];
   sections: PageSection[];
   faq?: { question: string; answer: string }[];

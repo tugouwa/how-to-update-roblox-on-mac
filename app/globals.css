@@ -44,12 +44,14 @@
   --pad-card: 1.25rem 1.375rem;
   --motion-ease: cubic-bezier(0.3, 0, 0.2, 1);
   /* Reading measures. The kit's 80ch runs at about 96 real characters a line in
-     Instrument Sans (one ch ≈ 12px there) and its 880px lead cap at about 100 —
-     both past the 45–75 character comfort band, so both come down to real
-     character counts: 46ch ≈ 545px ≈ 65 characters, 34rem ≈ 544px ≈ 69 in the
-     18px lead (the site's own measure, applied through the kit's variables). */
-  --ss-measure: 46ch;
-  --ss-lead: 34rem;
+     Instrument Sans and its 880px lead cap past the 45–75 character comfort
+     band. The ch unit is the width of the "0" glyph, wider than running text:
+     measured on the built page, 46ch held only about 40 characters a line, so
+     the measure comes up to 60ch and the lead to 38rem — both in the 45–75
+     real-character band (the site's own measure, applied through the kit's
+     variables). */
+  --ss-measure: 60ch;
+  --ss-lead: 38rem;
 }
 
 html { color-scheme: dark; }
@@ -388,6 +390,10 @@ table.ss-table { inline-size: 100%; border-collapse: collapse; font-variant-nume
    keeps its own column instead of spanning the whole row. */
 .ss-cards.ss-cards-prose { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .ss-cards.ss-cards-prose[data-odd] > :last-child { grid-column: auto; }
+/* Beside the page's aside (the fixes' picture), prose cards sit in the 2fr
+   split column, where two card columns hold about 34 characters a line — under
+   the reading floor. There the cards read one to a row, at the page's measure. */
+.ss-split-media .ss-cards.ss-cards-prose { grid-template-columns: 1fr; }
 
 .ss-split-media { display: grid; gap: 20px; grid-template-columns: 1fr; align-items: start; }
 @media (min-width: 46rem) {
@@ -448,6 +454,11 @@ figure { margin: 0; }
   .ss-hero-head h1 { font-size: var(--text-display); line-height: 1.06; }
 }
 .ss-hero-intro { color: var(--text-muted); max-inline-size: 75ch; }
+
+/* A long trio that falls back to rows (one item per row, pointTrio) fills the
+   whole column, and its reading line ran past 120 characters; cap each item to
+   the page's measure so every reading line stays in the 45–90 band. */
+.ss-points[data-trio="rows"] li { max-inline-size: var(--ss-measure); }
 
 ul.ss-points > li::before { color: var(--secondary); }
 ol.ss-points > li::before { color: var(--text-muted); background: var(--surface-alt); }

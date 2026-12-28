@@ -26,7 +26,7 @@
         },
         {
           "title": "Launch Roblox from Applications",
-          "body": "Open Applications and start Roblox. Sign in with your Roblox account — your avatar, items and friends live on Roblox's servers, so a fresh install loses nothing."
+          "body": "Open Applications and start Roblox. The first launch asks you to sign in once; after that the client remembers you and opens straight to where you left off until you sign out yourself."
         },
         {
           "title": "Let the first update run before you play",
