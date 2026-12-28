@@ -2,7 +2,12 @@
   "title": "Roblox Mac Update Notes — Current Build & How It Works",
   "description": "Roblox ships Mac client builds continuously, not on a fixed calendar. See the current MacPlayer build, checked 2026-12-28, and how to read build changes.",
   "h1": "Roblox Mac Update Notes: The Current Build and How Mac Updates Actually Work",
-  "heroText": "Roblox does not publish update notes for the Mac client, and it doesn't follow a release calendar either: new MacPlayer builds are pushed continuously, whenever the pipeline is ready. There is no changelog page to read. The build number Roblox is serving right now *is* the update record — so this Roblox Mac Update Notes page does two things instead. First, we show you the current MacPlayer build, read from Roblox's own version service and dated. Second, we teach you how the Mac auto-update actually behaves and how to read the dated build rows on [/updates/](/updates/) yourself, so a new build is something you can verify, not something you have to guess at. If your app is stuck rather than just behind, the fixes live on [how to update Roblox on Mac](/).",
+  "heroText": "Roblox does not publish update notes for the Mac client, and it doesn't follow a release calendar either: new MacPlayer builds are pushed continuously, whenever the pipeline is ready. There is no changelog page to read. The build number Roblox is serving right now *is* the update record — so this Roblox Mac Update Notes page does two things instead:",
+  "heroList": [
+    { "text": "Show you the current MacPlayer build, read from Roblox's own version service and dated." },
+    { "text": "Teach you how the Mac auto-update actually behaves and how to read the dated build rows on [/updates/](/updates/) yourself, so a new build is something you can verify, not something you have to guess at." }
+  ],
+  "heroNote": "If your app is stuck rather than just behind, the fixes live on [how to update Roblox on Mac](/).",
   "ctas": [
     {
       "label": "Fix an update that's stuck",
@@ -34,7 +39,7 @@
         },
         {
           "title": "Last checked",
-          "body": "2026-12-28, read directly from Roblox's public version service. Trust the date, not the number: if you're reading this well after that date, a newer build is probably being served, and the rows on [/updates/](/updates/) are where the newer readings land."
+          "body": "2026-12-28, read directly from [Roblox's public version service](https://clientsettings.roblox.com/v2/client-version/MacPlayer). Trust the date, not the number: if you're reading this well after that date, a newer build is probably being served, and the rows on [/updates/](/updates/) are where the newer readings land."
         }
       ]
     },
@@ -130,7 +135,7 @@
     },
     {
       "question": "Can I install an older Mac build to roll back an update?",
-      "answer": "Not in any supported way. The version service only hands out the build Roblox is currently serving, so there is no official source for a previous Mac build, and downloads from unofficial mirrors are an account-safety risk we won't recommend. Your practical options are fixing the current build (home page) or a clean reinstall (/install/)."
+      "answer": "Not in any supported way. The version service only hands out [the build Roblox is currently serving](https://clientsettings.roblox.com/v2/client-version/MacPlayer), so there is no official source for a previous Mac build — the current client comes from [Roblox's official download page](https://www.roblox.com/download) — and downloads from unofficial mirrors are an account-safety risk we won't recommend. Your practical options are fixing the current build (home page) or a clean reinstall (/install/)."
     },
     {
       "question": "Does the Mac client update while Roblox is closed?",

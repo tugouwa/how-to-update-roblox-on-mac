@@ -61,7 +61,7 @@
     {
       "id": "update-steps",
       "title": "How updating works",
-      "body": "Desktop Roblox updates itself inside the launch flow, so the steps are short. What you do depends on whether the app opens at all.",
+      "body": "Desktop Roblox updates itself inside the launch flow, so how to update Roblox on Mac is three situations, not one button — an app that opens, an app that prompts, an app that won't start — and the steps below take each in turn.",
       "steps": [
         {
           "title": "Open Roblox and press Play",
@@ -80,7 +80,9 @@
     {
       "id": "when-update-fails",
       "title": "When the update fails",
-      "body": "Most Roblox update failed cases on a Mac come down to the connection, not the app — work down this list; each fix takes a minute. One check first: the [version history](/updates/) lists the Mac build Roblox serves today, and if your app opens and plays, it is already that build. For a loop that keeps coming back, the [install guide](/install/) carries the full clean-reinstall walkthrough.",
+      "body": "Most Roblox update failed cases on a Mac come down to the connection, not the app — work down this list; each fix takes a minute.",
+      "checkFirst": "One check first: the [version history](/updates/) lists the Mac build Roblox serves today, and if your app opens and plays, it is already that build.",
+      "loopNote": "For a loop that keeps coming back, the [install guide](/install/) carries the full clean-reinstall walkthrough.",
       "items": [
         {
           "title": "Turn off your VPN",
