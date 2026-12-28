@@ -27,7 +27,7 @@ export default function UpdateNotesPage({ route, content, config }: NativeRouteP
           intro={paragraph(content.heroText)}
         >
           {factSection ? (
-            <div className="ss-tool update-notes-board">
+            <div id="current-build" className="ss-tool update-notes-board">
               <div className="ss-tool-part">
                 <Cards>
                   {(factSection.items ?? []).map((item) => (
