@@ -216,10 +216,10 @@
       "contentKey": "update-notes",
       "role": "guide",
       "title": "Roblox Mac Update Notes — Current Build & How It Works",
-      "description": "Roblox ships Mac client builds continuously, not on a fixed calendar. See the current MacPlayer build, checked 2026-12-21, and how to read build changes.",
+      "description": "Roblox ships Mac client builds continuously, not on a fixed calendar. See the current MacPlayer build, checked 2026-12-28, and how to read build changes.",
       "index": true,
       "navLabel": "Update Notes",
-      "lastModified": "2026-12-24",
+      "lastModified": "2026-12-28",
       "canonical": "/update-notes/"
     }
   ],
@@ -789,9 +789,9 @@
     },
     {
       "path": "/images/entities/macplayer-current-build.svg",
-      "subject": "0.751.0.7511587",
+      "subject": "0.751.0.7511605",
       "purpose": "",
-      "alt": "0.751.0.7511587",
+      "alt": "0.751.0.7511605",
       "source": "ai-generated-original",
       "sourcePage": null,
       "license": "ai-generated-original",

@@ -26,17 +26,17 @@
         "rows": [
           {
             "cells": [
-              "0.751.0.7511587",
-              "version-946bb971ab374656",
+              "0.751.0.7511605",
+              "version-9949074535e54a0f",
               "working",
-              "2026-12-21"
+              "2026-12-28"
             ],
             "status": "working",
             "recordKey": "macplayer-current-build",
             "evidenceRefs": [
               "ev_038"
             ],
-            "observedAt": "2026-12-21",
+            "observedAt": "2026-12-28",
             "sourceUrl": "https://clientsettings.roblox.com/v2/client-version/MacPlayer"
           },
           {
@@ -55,7 +55,7 @@
             "sourceUrl": "https://www.wikihow.com/Update-Roblox"
           }
         ],
-        "lastCheckedAt": "2026-12-21"
+        "lastCheckedAt": "2026-12-28"
       }
     },
     {

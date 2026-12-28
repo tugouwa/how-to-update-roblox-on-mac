@@ -1,8 +1,8 @@
 {
   "title": "Roblox Mac Update Notes — Current Build & How It Works",
-  "description": "Roblox ships Mac client builds continuously, not on a fixed calendar. See the current MacPlayer build, checked 2026-12-21, and how to read build changes.",
+  "description": "Roblox ships Mac client builds continuously, not on a fixed calendar. See the current MacPlayer build, checked 2026-12-28, and how to read build changes.",
   "h1": "Roblox Mac Update Notes: The Current Build and How Mac Updates Actually Work",
-  "heroText": "Roblox does not publish update notes for the Mac client, and it doesn't follow a release calendar either: new MacPlayer builds are pushed continuously, whenever the pipeline is ready. There is no changelog page to read. The build number Roblox is serving right now *is* the update record — so on this page we do two things instead. First, we show you the current MacPlayer build, read from Roblox's own version service and dated. Second, we teach you how the Mac auto-update actually behaves and how to read the dated build rows on [/updates/](/updates/) yourself, so a new build is something you can verify, not something you have to guess at. If your app is stuck rather than just behind, the fixes live on [how to update Roblox on Mac](/).",
+  "heroText": "Roblox does not publish update notes for the Mac client, and it doesn't follow a release calendar either: new MacPlayer builds are pushed continuously, whenever the pipeline is ready. There is no changelog page to read. The build number Roblox is serving right now *is* the update record — so this Roblox Mac Update Notes page does two things instead. First, we show you the current MacPlayer build, read from Roblox's own version service and dated. Second, we teach you how the Mac auto-update actually behaves and how to read the dated build rows on [/updates/](/updates/) yourself, so a new build is something you can verify, not something you have to guess at. If your app is stuck rather than just behind, the fixes live on [how to update Roblox on Mac](/).",
   "ctas": [
     {
       "label": "Fix an update that's stuck",
@@ -22,11 +22,11 @@
       "items": [
         {
           "title": "Version",
-          "body": "0.751.0.7511587 — the MacPlayer client build Roblox is currently distributing."
+          "body": "0.751.0.7511605 — the MacPlayer client build Roblox is currently distributing."
         },
         {
           "title": "Build upload",
-          "body": "version-946bb971ab374656 — the specific upload the version service points the Mac client at."
+          "body": "version-9949074535e54a0f — the specific upload the version service points the Mac client at."
         },
         {
           "title": "Status",
@@ -34,7 +34,7 @@
         },
         {
           "title": "Last checked",
-          "body": "2026-12-21, read directly from Roblox's public version service. Trust the date, not the number: if you're reading this well after that date, a newer build is probably being served, and the rows on [/updates/](/updates/) are where the newer readings land."
+          "body": "2026-12-28, read directly from Roblox's public version service. Trust the date, not the number: if you're reading this well after that date, a newer build is probably being served, and the rows on [/updates/](/updates/) are where the newer readings land."
         }
       ]
     },
@@ -76,7 +76,7 @@
         },
         {
           "title": "Worked example",
-          "body": "Input: Get Info on your Roblox app reads 0.751.0.7510314. Checked output: the newest row on /updates/ was 0.751.0.7511587, checked 2026-12-21. Your build is lower in the last segment, so your copy is older than what Roblox is serving — which is expected and harmless if you haven't launched a game since the newer build shipped. Launch any experience and the client brings itself up to that number."
+          "body": "Input: Get Info on your Roblox app reads 0.751.0.7510314. Checked output: the newest row on /updates/ was 0.751.0.7511605, checked 2026-12-28. Your build is lower in the last segment, so your copy is older than what Roblox is serving — which is expected and harmless if you haven't launched a game since the newer build shipped. Launch any experience and the client brings itself up to that number."
         },
         {
           "title": "Likely mistake: treating a mismatch as a fault",
@@ -125,7 +125,7 @@
   ],
   "faq": [
     {
-      "question": "Why does the version number have four parts, like 0.751.0.7511587?",
+      "question": "Why does the version number have four parts, like 0.751.0.7511605?",
       "answer": "The final segment is the per-build number — it's the part that increments when Roblox ships a new Mac build, and it's the segment worth comparing first when you line your app up against a dated row. The leading parts identify the release line and change far less often, so two builds that differ only in the last segment are a routine, incremental push."
     },
     {
