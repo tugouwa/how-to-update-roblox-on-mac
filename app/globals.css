@@ -43,14 +43,16 @@
   --pad-panel: clamp(1.25rem, 1.05rem + 0.6vw, 1.75rem);
   --pad-card: 1.25rem 1.375rem;
   --motion-ease: cubic-bezier(0.3, 0, 0.2, 1);
-  /* Reading measures. The kit's 80ch runs at about 96 real characters a line in
-     Instrument Sans and its 880px lead cap past the 45–75 character comfort
-     band. The ch unit is the width of the "0" glyph, wider than running text:
-     measured on the built page, 46ch held only about 40 characters a line, so
-     the measure comes up to 60ch and the lead to 38rem — both in the 45–75
-     real-character band (the site's own measure, applied through the kit's
-     variables). */
-  --ss-measure: 60ch;
+  /* Reading measures. The kit's 80ch runs at about 96 real characters a line
+     in Instrument Sans and its 880px lead cap past the 45–75 character comfort
+     band. A ch inside a custom property resolves against the element that uses
+     the variable, not :root: at 18px Instrument Sans ch is 12px, so 60ch was
+     720px and still held ~79 real characters a line (measured on the built
+     /updates/ page — the post-launch re-check caught this). Real characters
+     per ch is ~1.32 at every text size for this font, so 52ch holds about 68
+     real characters a line — inside the 45–75 band (the site's own measure,
+     applied through the kit's variables). */
+  --ss-measure: 52ch;
   --ss-lead: 38rem;
 }
 
