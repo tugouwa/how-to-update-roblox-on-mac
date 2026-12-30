@@ -152,7 +152,7 @@ a:hover { text-decoration-thickness: 2px; }
   white-space: nowrap;
 }
 
-.ss-header-nav { display: flex; align-items: center; gap: 18px; }
+.ss-header-nav { display: flex; flex-wrap: wrap; align-items: center; gap: 18px; }
 .ss-header-nav a {
   font-size: 0.9375rem;
   font-weight: 500;
@@ -173,7 +173,7 @@ a:hover { text-decoration-thickness: 2px; }
 }
 @media (max-width: 640px) {
   .ss-header-row { flex-wrap: wrap; row-gap: 2px; padding-block: 10px; }
-  .ss-header-nav { order: 3; flex-basis: 100%; margin-inline-start: 0; gap: 16px; padding-block-start: 4px; }
+  .ss-header-nav { order: 3; flex-basis: 100%; flex-wrap: wrap; margin-inline-start: 0; gap: 6px 16px; padding-block-start: 4px; }
 }
 
 /* ---- Footer ---------------------------------------------------------- */

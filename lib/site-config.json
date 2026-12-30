@@ -221,6 +221,17 @@
       "navLabel": "Update Notes",
       "lastModified": "2026-12-28",
       "canonical": "/update-notes/"
+    },
+    {
+      "path": "/update-troubleshooting/",
+      "contentKey": "update-troubleshooting",
+      "role": "guide",
+      "title": "Roblox Won't Update on Mac: Causes and Fixes",
+      "description": "Roblox won't update on your Mac? See the verified causes — stuck downloads, update loops, low disk space — and the step-by-step fixes, each dated and sourced.",
+      "index": true,
+      "navLabel": "Update Troubleshooting",
+      "lastModified": "2026-12-30",
+      "canonical": "/update-troubleshooting/"
     }
   ],
   "nav": [
@@ -239,6 +250,10 @@
     {
       "label": "Update Notes",
       "href": "/update-notes/"
+    },
+    {
+      "label": "Update Troubleshooting",
+      "href": "/update-troubleshooting/"
     }
   ],
   "navGroups": [],
@@ -859,6 +874,10 @@
         {
           "label": "Update Notes",
           "href": "/update-notes/"
+        },
+        {
+          "label": "Update Troubleshooting",
+          "href": "/update-troubleshooting/"
         }
       ]
     },
