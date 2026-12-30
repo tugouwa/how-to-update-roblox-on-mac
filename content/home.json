@@ -2,7 +2,7 @@
   "title": "How to Update Roblox on Mac — Current Version & Quick Fix",
   "description": "Roblox on Mac updates itself when you launch a game. See today's Mac client build, the quick fix when the update fails, and when it was last checked.",
   "h1": "How to Update Roblox on Mac",
-  "heroText": "Roblox on Mac updates automatically the moment you start a game — there is no separate update button to hunt for. The real question is whether the build on your Mac is the one Roblox is serving today, and how to get past it when the update fails or loops. This page shows the exact Mac client build Roblox's version service was serving when we last checked, plus the fixes written for the Mac only. This is an independent player guide, not affiliated with Roblox Corporation; every dated check lives on [Roblox Mac version history](/updates/).",
+  "heroText": "Roblox on Mac updates automatically the moment you start a game — there is no separate update button to hunt for. The real question is whether the build on your Mac is the one Roblox is serving today, and how to get past it when the update fails or loops. This page shows the exact Mac client build Roblox's version service was serving when we last checked, plus the fixes written for the Mac only. This is an independent player guide, not affiliated with Roblox Corporation; every dated check lives on [Roblox Mac version history](/updates/), and what each build changed is written in the [roblox mac update notes](/update-notes/).",
   "ctas": [
     {
       "label": "Check today's Mac build",
