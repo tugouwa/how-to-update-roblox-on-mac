@@ -397,9 +397,13 @@ table.ss-table { inline-size: 100%; border-collapse: collapse; font-variant-nume
    the reading floor. There the cards read one to a row, at the page's measure. */
 .ss-split-media .ss-cards.ss-cards-prose { grid-template-columns: 1fr; }
 
-.ss-split-media { display: grid; gap: 20px; grid-template-columns: 1fr; align-items: start; }
+.ss-split-media { display: grid; gap: 20px; grid-template-columns: 1fr; }
 @media (min-width: 46rem) {
   .ss-split-media { grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); }
+  /* The picture is the split's short side: one card a row leaves about half a
+     screen of nothing under it. The picture grows to the cards' height and
+     crops from its centre instead, so neither column ends in nothing. */
+  .ss-split-media > .ss-figure img { flex: 1 1 auto; min-block-size: 0; object-fit: cover; }
 }
 
 /* ---- Figure ------------------------------------------------------------------------ */
