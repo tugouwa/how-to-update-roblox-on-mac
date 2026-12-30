@@ -107,6 +107,9 @@ export default function InstallPage({ route, content, config }: NativeRouteProps
             <p>
               {t.installRelatedNote} <a href="/update-notes/">{t.installRelatedLinkLabel}</a>
             </p>
+            <p>
+              {t.installTroubleshootingNote} <a href="/update-troubleshooting/">{t.installTroubleshootingLinkLabel}</a>
+            </p>
           </Section>
         ) : null}
 

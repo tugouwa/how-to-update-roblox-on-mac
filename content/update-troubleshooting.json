@@ -1,0 +1,144 @@
+{
+  "title": "Roblox Won't Update on Mac: Causes and Fixes",
+  "description": "Roblox won't update on your Mac? See the verified causes — stuck downloads, update loops, low disk space — and the step-by-step fixes, each dated and sourced.",
+  "h1": "Roblox Won't Update on Mac: Causes and Fixes",
+  "heroText": "Roblox won't update on your Mac for one of three verified reasons: a download that stalls before the new build lands, the splash window looping without ever reaching a game, or a disk without enough free room for a full client. The fixes work in a fixed order — fully quit Roblox and its launcher process, confirm your Mac's free disk space, then reinstall Roblox over the existing install. Work down that order before touching anything else: the first two steps are quick and safe, and the reinstall last clears every remaining cause at once. If your app is simply a build or two behind and launches fine, you don't have a fault at all — launching any game brings it current.",
+  "ctas": [
+    {
+      "label": "Check the current build & start the fixes",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "Full reinstall guide",
+      "href": "/install/"
+    },
+    {
+      "label": "How Mac updates work",
+      "href": "/update-notes/"
+    }
+  ],
+  "sections": [
+    {
+      "id": "verified-causes",
+      "title": "The three verified causes",
+      "body": "Three causes are verified for a Mac client that won't update, each with the source we checked it against and the date of the check. The labels matter: a cause marked Verified is backed by a clickable source, and anything the sources don't confirm carries an Unconfirmed label instead of being stated as fact. All three below are Verified as of the check date — and each maps to a step in the fix order, which is why the fixes are ordered the way they are.",
+      "items": [
+        {
+          "title": "Stuck download — Verified",
+          "body": "The Mac update is not a small patch. At launch, the client asks Roblox's servers which build is current and fetches an entirely new build — the app is replaced, not patched in place. A download that stalls mid-fetch leaves you on the splash window with no progress and no error. Verified 2026-12-28 against the update mechanism documented on [/update-notes/](/update-notes/) and [Roblox's public version service](https://clientsettings.roblox.com/v2/client-version/MacPlayer), which is where the build the client pulls is served from."
+        },
+        {
+          "title": "Update loop — Verified",
+          "body": "The splash window opens, closes, and opens again, and no game ever loads. That looping is the signature of a half-completed replacement: the old client is gone or unusable before the new build finished arriving, so every launch restarts the update from the top. Verified 2026-12-28 from the same replace-at-launch behavior on [/update-notes/](/update-notes/) — because the update replaces the whole app, a broken replacement loops rather than resuming."
+        },
+        {
+          "title": "Not enough disk space — Verified",
+          "body": "A whole new build has to land on disk before the old app is swapped out, so the update needs room for a full client. If your Mac's storage is nearly full, the download or the swap can fail and the update never completes. Verified 2026-12-28 against the replace-at-launch mechanism on [/update-notes/](/update-notes/). One part stays Unconfirmed: the exact amount of free space needed — no source we checked states a threshold, so we don't quote one either."
+        }
+      ]
+    },
+    {
+      "id": "step-by-step-fix",
+      "title": "The fix, step by step",
+      "body": "Work down these three steps in order, and stop as soon as the problem is gone. The order is deliberate: quitting first removes a running process that can hold the loop open, the disk check rules out a cause no reinstall can fix, and the reinstall is last because it clears every remaining cause at once. These are the only steps the verified causes need — no third-party cleaner tools, no account changes, no settings surgery, because none of that is part of any verified fix.",
+      "items": [
+        {
+          "title": "Step 1: Fully quit Roblox and its launcher process",
+          "body": "Press Cmd+Q with the Roblox app focused — closing the window is not quitting. Then open Activity Monitor (Applications > Utilities), type Roblox into the search field, and quit any Roblox process still listed. A process that survives in the background can keep the old build alive or sit in the middle of a half-finished replacement — exactly the state the update loop feeds on."
+        },
+        {
+          "title": "Step 2: Confirm free disk space",
+          "body": "Click the Apple menu > About This Mac > Storage (on recent macOS this opens System Settings, where Storage sits under General). If the panel shows the disk nearly full, clear space until macOS itself stops complaining about storage — we don't quote a gigabyte figure because no verified source states one. If the disk has comfortable room, move on; this cause isn't yours."
+        },
+        {
+          "title": "Step 3: Reinstall Roblox over the existing install",
+          "body": "With Roblox fully quit, run the Roblox installer again and let it replace the app already in your Applications folder. The over-install swaps the damaged copy for a fresh build without a prior uninstall — and since it delivers a complete new client, it fixes a stuck download, a loop, and a corrupted install in one move. If the over-install doesn't take, the clean-uninstall variant is the [full install guide's](/install/) job, not a step to improvise here."
+        }
+      ]
+    },
+    {
+      "id": "worked-example",
+      "title": "Worked example: two readings decide the fix",
+      "body": "Here is the whole page's logic in one worked example, using the same input-to-output comparison our update notes teach. Two readings — what your app carries, what Roblox is serving — tell you whether you have a fault at all, and if so, which step in the order is yours.",
+      "items": [
+        {
+          "title": "The input",
+          "body": "Quit Roblox with Cmd+Q, open Applications in Finder, select the Roblox app, and press Cmd+I for Get Info. Read the Version line: say it shows 0.751.0.7510314."
+        },
+        {
+          "title": "The checked output",
+          "body": "The newest dated row on [/updates/](/updates/) reads 0.751.0.7511605, checked 2026-12-28 from Roblox's public version service. That is the build the client will pull at your next launch."
+        },
+        {
+          "title": "The reading that decides the fix",
+          "body": "Your build is lower in the last segment. Launch a game: if the client comes up and plays, that was version lag, not a fault — nothing on this page needed doing. If the splash window loops instead, the mismatch plus the loop is the half-completed replacement: skip ahead to the reinstall step."
+        },
+        {
+          "title": "Likely mistake: matching numbers, still looping",
+          "body": "If Get Info already shows the served build and the client still loops, stop comparing versions — the copy on disk carries the right number but arrived damaged. A version check can't see that; the reinstall over the existing install is the step that fixes it."
+        }
+      ]
+    },
+    {
+      "id": "when-reinstall",
+      "title": "When a manual reinstall is the fix",
+      "body": "Reinstalling is the fix when the first two steps don't clear the problem — but \"reinstall\" has a light version and a full version, and the full version has its own page. We point rather than duplicate.",
+      "items": [
+        {
+          "title": "Start with the light version: the over-install",
+          "body": "Step 3 above is the light version: the installer runs over the existing app and replaces it in place. Most damaged installs end here."
+        },
+        {
+          "title": "If the over-install doesn't take: clean uninstall, then fresh",
+          "body": "When the app keeps misbehaving after an over-install, the copy needs to leave the disk entirely before the fresh one lands. The tested flow is the four-step [how to install Roblox on Mac](/install/) guide — follow it as written rather than mixing steps."
+        },
+        {
+          "title": "Why replacing the app works",
+          "body": "The update mechanism replaces the whole client at launch; a reinstall simply performs that replacement by hand, from a source that is known good. [/update-notes/](/update-notes/) explains the mechanism if you want the why."
+        },
+        {
+          "title": "Your account is untouched",
+          "body": "Account and progress live on Roblox's servers. Nothing in an uninstall or reinstall reads or changes them — which is why this site never asks for credentials."
+        }
+      ]
+    },
+    {
+      "id": "last-checked",
+      "title": "Last checked and sources",
+      "body": "Every fact on this page was verified on one date, against the sources below. If you're reading this long after that date, the served build has almost certainly moved — the dated rows on [/updates/](/updates/) are where newer readings land.",
+      "items": [
+        {
+          "title": "Last checked",
+          "body": "2026-12-28. The build read on that date appears in the worked example above, and every fresh reading becomes a new dated row on [/updates/](/updates/)."
+        },
+        {
+          "title": "Sources",
+          "body": "Build data is read directly from [Roblox's public version service](https://clientsettings.roblox.com/v2/client-version/MacPlayer), with each reading recorded on [/updates/](/updates/). The causes on this page were verified against the update behavior documented on [/update-notes/](/update-notes/)."
+        },
+        {
+          "title": "Non-official disclaimer",
+          "body": "How To Update Roblox On Mac is an unofficial player-help site, not affiliated with or endorsed by Roblox Corporation. We never ask for account credentials, and every claim the sources don't confirm is labelled Unconfirmed rather than stated as fact."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Roblox is stuck on 'updating' on my Mac — which cause is that?",
+      "answer": "Depends on what you see. A progress bar that sits without moving is the stuck download; the splash window opening and closing forever with no game is the update loop. Both are verified causes on this page (checked 2026-12-28), and both are cleared by the same three steps, in order."
+    },
+    {
+      "question": "I get a Roblox update error on macOS — is that something different?",
+      "answer": "An error at launch, or a client that updates and then can't enter a game, comes down to the same verified causes: a download that never finished, a replacement that half-happened, or a disk without room (checked 2026-12-28). Run the fix order top to bottom; if the error survives a reinstall over the existing install, the clean-uninstall flow on [/install/](/install/) is next."
+    },
+    {
+      "question": "How do I check which Mac client version I have?",
+      "answer": "Quit Roblox with Cmd+Q, select the app in Finder, press Cmd+I, and read the Version line. Compare it with the newest dated row on [/updates/](/updates/) — the full input-to-output procedure is on [/update-notes/](/update-notes/). A lower number on your side is normal between builds, not a fault."
+    },
+    {
+      "question": "Will reinstalling Roblox delete my account or progress?",
+      "answer": "No. Your account, avatars and progress live on Roblox's servers, and no step on this page — quit, disk check, uninstall or reinstall — touches them (verified 2026-12-28). This site never asks for account credentials."
+    }
+  ]
+}

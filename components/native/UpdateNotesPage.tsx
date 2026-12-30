@@ -153,6 +153,9 @@ export default function UpdateNotesPage({ route, content, config }: NativeRouteP
         {content.faq?.length ? (
           <Section id="update-notes-questions" title={t.updateNotesFaqTitle}>
             <Faq items={content.faq} />
+            <p>
+              {t.updateNotesTroubleshootingNote} <a href="/update-troubleshooting/">{t.updateNotesTroubleshootingLinkLabel}</a>
+            </p>
           </Section>
         ) : null}
 
