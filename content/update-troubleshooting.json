@@ -2,7 +2,7 @@
   "title": "Roblox Won't Update on Mac: Causes and Fixes",
   "description": "Roblox won't update on your Mac? See the verified causes — stuck downloads, update loops, low disk space — and the step-by-step fixes, each dated and sourced.",
   "h1": "Roblox Won't Update on Mac: Causes and Fixes",
-  "heroText": "Roblox won't update on your Mac for one of three verified reasons: a download that stalls before the new build lands, the splash window looping without ever reaching a game, or a disk without enough free room for a full client. The fixes work in a fixed order — fully quit Roblox and its launcher process, confirm your Mac's free disk space, then reinstall Roblox over the existing install. Work down that order before touching anything else: the first two steps are quick and safe, and the reinstall last clears every remaining cause at once. If your app is simply a build or two behind and launches fine, you don't have a fault at all — launching any game brings it current.",
+  "heroText": "Roblox won't update on your Mac for one of three verified reasons: a download that stalls before the new build lands, the splash window looping without ever reaching a game, or a disk without enough free room for a full client.\n\nThe fixes work in a fixed order — fully quit Roblox and its launcher process, confirm your Mac's free disk space, then reinstall Roblox over the existing install.\n\nWork down that order before touching anything else: the first two steps are quick and safe, and the reinstall last clears every remaining cause at once.\n\nIf your app is simply a build or two behind and launches fine, you don't have a fault at all — launching any game brings it current.",
   "ctas": [
     {
       "label": "Check the current build & start the fixes",
