@@ -278,6 +278,26 @@ function framed(child: ReactNode, index: number): ReactNode {
   return isValidElement(child) && child.type === "table" ? <div key={child.key ?? undefined} className="ss-scroll">{child}</div> : child;
 }
 
+/**
+ * The narrow-desktop aside band (2026-12 launch re-check). The home's ss-body
+ * set a short column beside a long one — the step prose beside its checklist
+ * aside — and at ~1024px the short side read as about half a screen of blank.
+ * The split's geometry is frame.css's, which the builder rewrites from the
+ * template, so the band override ships with the markup that renders the split:
+ * from 736px through 1080px the two columns stack in DOM order — the flow
+ * first, the aside under it, frame.css's own gap between — each full width, so
+ * the home's short column reads above its long one and nothing ends in a
+ * half-width blank. Below 736px and above 1080px the kit's own rules stand, so
+ * mobile and the wide desktop split are untouched. !important because this
+ * sheet's cascade position against frame.css's link is not the kit's to choose.
+ */
+const ASIDE_STACK_BAND = `
+@media (min-width: 736px) and (max-width: 1080px) {
+  .ss-body[data-aside] { display: grid !important; grid-template-columns: minmax(0, 1fr) !important; }
+  .ss-body[data-aside] > * { grid-area: auto !important; }
+}
+`;
+
 /** One section of the page: the heading on top, the parts below it, the system's spacing between and around them. */
 export function Section({ id, title, lead, aside, band, level = 2, className, children }: SectionProps) {
   const Lead = plainSlot(lead) ? "p" : "div";
@@ -302,6 +322,7 @@ export function Section({ id, title, lead, aside, band, level = 2, className, ch
         ) : null}
         {body.length || aside ? (
           <div className="ss-body" data-aside={aside ? "" : undefined}>
+            {aside ? <style>{ASIDE_STACK_BAND}</style> : null}
             <div className="ss-flow">{body.map(framed)}</div>
             {aside ? <aside className="ss-flow">{aside}</aside> : null}
           </div>

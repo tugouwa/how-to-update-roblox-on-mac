@@ -102,6 +102,9 @@ export default function UpdateTroubleshootingPage({ route, content, config }: Na
   const causesSection = sections.find((section) => section.id === "verified-causes") ?? sections[0];
   const teachingSections = sections.filter((section) => section !== causesSection);
   const closingCta = content.ctas.find((cta) => cta.primary) ?? content.ctas[0];
+  // The hero brief is one string; its blank-line blocks become the intro's
+  // list items, so the long paragraph reads as points with its words unchanged.
+  const heroBlocks = String(content.heroText ?? "").split(/\n{2,}/).map((text) => text.trim()).filter(Boolean);
 
   return (
     <>
@@ -109,7 +112,13 @@ export default function UpdateTroubleshootingPage({ route, content, config }: Na
       <main id="main">
         <HeroTool
           title={content.h1}
-          intro={paragraph(content.heroText)}
+          intro={
+            heroBlocks.length > 1 ? (
+              <Points items={heroBlocks.map((text, index) => ({ key: String(index), text }))} />
+            ) : (
+              paragraph(content.heroText)
+            )
+          }
         >
           {causesSection ? (
             <div className="ss-tool troubleshooting-board">
